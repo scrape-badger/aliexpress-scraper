@@ -1,0 +1,59 @@
+{
+  "store_id": "1101213261",
+  "canonical_store_id": "2343184",
+  "seller_id": "228486479",
+  "url": "https://www.aliexpress.com/store/1101213261",
+  "profile": {
+    "businessLicenseTitle": "Business License",
+    "countryCode": "CN",
+    "countryName": "China",
+    "fans": false,
+    "followedButtonTitle": "Followed",
+    "follows": "3.5M followers",
+    "hasStore": true,
+    "since": "From Aug 01, 2016",
+    "storeBackGroundImage": "https://ae-pic-a1.aliexpress-media.com/kf/S6c63f8483be64935b2b5e50da215fad1c.jpg",
+    "storeLogo": "https://ae-pic-a1.aliexpress-media.com/kf/Sf6657fc41fae40e69c460040359d181b7.jpg",
+    "storeName": "BASEUS Official Store",
+    "storeNum": "2343184",
+    "storeTag": "https://ae-pic-a1.aliexpress-media.com/kf/H625437a088584b54aaa0e263fd316eff9/176x60.png",
+    "successFollowedTip": "successfully followed",
+    "unfollowButtonTitle": "Follow",
+    "unfollowedTip": "successfully unfollowed"
+  },
+  "review_summary": {
+    "buyerEvaluationInfoTitle": "Customer reviews ",
+    "positiveFeedBackHigherLevel": true,
+    "positiveFeedBackTitle": "positive reviews",
+    "positiveFeedBackValue": "98.6",
+    "totalNegativeSixMonths": "1,162",
+    "totalNegativeTitle": "Negative",
+    "totalNeutralSixMonths": "546",
+    "totalNeutralTitle": "Neutral",
+    "totalNumSixMonths": "77,885",
+    "totalPositiveSixMonths": "76,177",
+    "totalPositiveTitle": "Positive"
+  },
+  "operating_scores": [
+    {
+      "higherLevel": true,
+      "title": "store rating",
+      "value": "5.0"
+    },
+    {
+      "higherLevel": true,
+      "title": "Items as description",
+      "value": "4.9"
+    },
+    {
+      "higherLevel": true,
+      "title": "Communication",
+      "value": "4.9"
+    },
+    {
+      "higherLevel": true,
+      "title": "Shipping speed",
+      "value": "4.9"
+    }
+  ]
+}

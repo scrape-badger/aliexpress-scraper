@@ -1,0 +1,60 @@
+{
+  "categories": [
+    {
+      "id": "10075",
+      "code": "automotive",
+      "name": "Automotive",
+      "url": "https://www.aliexpress.com/p/calp-plus/index.html?osf=category_navigate_newTab2&queryFrom=kingKong&categoryTab=automotive",
+      "image": "https://ae-pic-a1.aliexpress-media.com/kf/S641d13301ae042999bbc1dc1edd2bb80K/27x27.png"
+    },
+    {
+      "id": "10000",
+      "code": "appliances",
+      "name": "Appliances",
+      "url": "https://www.aliexpress.com/p/calp-plus/index.html?osf=category_navigate_newTab2&queryFrom=kingKong&categoryTab=appliances",
+      "image": "https://ae-pic-a1.aliexpress-media.com/kf/S06ecd71dedef49a2b19caca6ec0d414fY/27x27.png"
+    },
+    {
+      "id": "11429",
+      "code": "women's_clothing",
+      "name": "Women's Clothing",
+      "url": "https://www.aliexpress.com/p/calp-plus/index.html?osf=category_navigate_newTab2&queryFrom=kingKong&categoryTab=women%27s_clothing",
+      "image": "https://ae-pic-a1.aliexpress-media.com/kf/S054e9426d16c4b61a71f70b3e2c4a753s/27x27.png"
+    },
+    {
+      "id": "10833",
+      "code": "men's_clothing",
+      "name": "Men's Clothing",
+      "url": "https://www.aliexpress.com/p/calp-plus/index.html?osf=category_navigate_newTab2&queryFrom=kingKong&categoryTab=men%27s_clothing",
+      "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sdaf9c16675c64afbbce35b1839e65afbn/27x27.png"
+    },
+    {
+      "id": "11344",
+      "code": "toys_&_games",
+      "name": "Toys & Games",
+      "url": "https://www.aliexpress.com/p/calp-plus/index.html?osf=category_navigate_newTab2&queryFrom=kingKong&categoryTab=toys_%26_games",
+      "image": "https://ae-pic-a1.aliexpress-media.com/kf/S561d8ec287864b809c7e2710891d796aV/27x27.png"
+    },
+    {
+      "id": "10312",
+      "code": "beauty_&_health",
+      "name": "Beauty & Health",
+      "url": "https://www.aliexpress.com/p/calp-plus/index.html?osf=category_navigate_newTab2&queryFrom=kingKong&categoryTab=beauty_%26_health",
+      "image": "https://ae-pic-a1.aliexpress-media.com/kf/S535befa297e247beb97fec52fee863cdM/27x27.png"
+    },
+    {
+      "id": "10475",
+      "code": "cell_phones_&_accessories",
+      "name": "Cell Phones & Accessories",
+      "url": "https://www.aliexpress.com/p/calp-plus/index.html?osf=category_navigate_newTab2&queryFrom=kingKong&categoryTab=cell_phones_%26_accessories",
+      "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sa92daba0dd894d0590fbaecb5cf9f917I/27x27.png"
+    },
+    {
+      "id": "11004",
+      "code": "patio,_lawn_&_garden",
+      "name": "Home & Living",
+      "url": "https://www.aliexpress.com/p/calp-plus/index.html?osf=category_navigate_newTab2&queryFrom=kingKong&categoryTab=patio%2C_lawn_%26_garden",
+      "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sf3ce8a4d256f4724843914fada892eb9r/27x27.png"
+    }
+  ]
+}

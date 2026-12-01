@@ -1,0 +1,393 @@
+{
+  "store_id": "1101213261",
+  "categories": [
+    {
+      "childList": [
+        {
+          "groupId": 40000008670165,
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S62fe4a014a0c4b468f83c8ef8fe75e26b.jpg",
+          "name": "Russian 3-7 Days",
+          "region": "GLOBAL",
+          "type": "manual"
+        }
+      ],
+      "groupId": 40000008443499,
+      "image": "https://img.alicdn.com/imgextra/i4/O1CN013Bz3gY22RdVKVqUY6_!!6000000007117-2-tps-316-316.png",
+      "name": "Fast Delivery Zone",
+      "region": "GLOBAL",
+      "type": "manual"
+    },
+    {
+      "childList": [
+        {
+          "groupId": 40000006521124,
+          "i18nName": "{\"Italian\":\"Realizzato per la serie IP18\",\"Russian\":\"Сделано для серии IP18\",\"Polish\":\"Wykonane dla serii IP18\",\"Hebrew\":\"סדרת ip18\",\"Korean\":\"IP18 시리즈를 위해 만든\",\"German\":\"Gemacht für ip18 Serie\",\"Japanese\":\"Ip18シリーズのために作られる\",\"Turkish\":\"IP18 serisi için yapılmış\",\"English\":\"Made for IP18 Series\",\"Ukrainian\":\"Сделано для серии IP18\",\"French\":\"Fabriqué pour la série IP18\",\"Arabic\":\"مصنوعة لسلسلة IP18\",\"Portuguese\":\"Feito para a série IP18\",\"Indonesian\":\"Dibuat untuk seri IP18\",\"Vietnamese\":\"Làm cho ip18 loạt\",\"Spanish\":\"Hecho para la serie IP18\",\"Thai\":\"ผลิตมาเพื่อ IP18ซีรีส์\",\"Dutch\":\"Gemaakt voor IP18-serie\"}",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S2035d03a31ab46ca96b866d8aa518885K.jpg",
+          "name": "Made for IP18 Series",
+          "region": "GLOBAL",
+          "type": "manual"
+        }
+      ],
+      "groupId": 40000006521122,
+      "image": "https://img.alicdn.com/imgextra/i4/O1CN013Bz3gY22RdVKVqUY6_!!6000000007117-2-tps-316-316.png",
+      "name": "New Arrival",
+      "region": "GLOBAL",
+      "type": "manual"
+    },
+    {
+      "childList": [
+        {
+          "groupId": 515811265,
+          "i18nName": "{\"Italian\":\"Per custodia iPhone\",\"Russian\":\"Для случая iPhone\",\"Polish\":\"Dla iphone case\",\"Hebrew\":\"עבור iPhone מקרה\",\"Korean\":\"아이폰 케이스\",\"German\":\"Für iphone hülle\",\"Japanese\":\"IPhoneケース用\",\"Turkish\":\"IPhone durumda\",\"English\":\"For iPhone case\",\"Ukrainian\":\"Для случая iPhone\",\"French\":\"Pour le cas d'iphone\",\"Arabic\":\"جراب iPhone\",\"Portuguese\":\"Para o caso do iphone\",\"Indonesian\":\"Untuk casing iPhone\",\"Vietnamese\":\"Cho trường hợp iPhone\",\"Spanish\":\"Funda para iPhone\",\"Thai\":\"สำหรับเคส iPhone\",\"Dutch\":\"Voor iphone hoesje\"}",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S163b22511faf41089fa8ad0d4ae5203aP.jpg",
+          "name": "For iPhone case",
+          "region": "GLOBAL",
+          "type": "manual"
+        },
+        {
+          "groupId": 40000008668356,
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S9ece5e73a74a4e059f5e71a0d3de66fa7.jpg",
+          "name": "For iPhone Glass",
+          "region": "GLOBAL",
+          "type": "manual"
+        }
+      ],
+      "groupId": 509673128,
+      "i18nName": "{\"Italian\":\"Custodia e vetro\",\"Russian\":\"Случай & стекло\",\"Polish\":\"Etui i szkło\",\"Hebrew\":\"מארז וזכוכית\",\"Korean\":\"케이스 & 유리\",\"German\":\"Fall & glas\",\"Japanese\":\"ケース & ガラス\",\"Turkish\":\"Kasa ve cam\",\"English\":\"Case & Glass\",\"Ukrainian\":\"Случай & стекло\",\"French\":\"Cas & Verre\",\"Arabic\":\"حالة والزجاج\",\"Portuguese\":\"Caso e vidro\",\"Indonesian\":\"Casing & kaca\",\"Vietnamese\":\"Trường hợp & thủy tinh\",\"Spanish\":\"Caso y vidrio\",\"Thai\":\"เคสและกระจก\",\"Dutch\":\"Hoesje & Glas\"}",
+      "image": "https://ae-pic-a1.aliexpress-media.com/kf/He9e89a6d7fca4e13bc125d33fdf80defi.jpg",
+      "name": "Case & Glass",
+      "region": "GLOBAL",
+      "type": "manual"
+    },
+    {
+      "childList": [
+        {
+          "groupId": 515812986,
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S2d9af1d917674230b78945ec7e6f3f22D.jpg",
+          "name": "Fast Charger",
+          "region": "GLOBAL",
+          "type": "manual"
+        },
+        {
+          "groupId": 511590492,
+          "i18nName": "{\"Italian\":\"Caricabatterie Wireless\",\"Russian\":\"Беспроводное зарядное устройство\",\"Polish\":\"Bezprzewodowa ładowarka\",\"Hebrew\":\"אלחוטי מטען\",\"Korean\":\"무선 충전기\",\"German\":\"Drahtlose Ladegerät\",\"Japanese\":\"ワイヤレス充電器\",\"Turkish\":\"Kablosuz şarj cihazı\",\"English\":\"Wireless Charger\",\"Ukrainian\":\"Беспроводное зарядное устройство\",\"French\":\"Chargeur sans fil\",\"Arabic\":\"شاحن لاسلكي\",\"Portuguese\":\"Carregador sem fio\",\"Indonesian\":\"Charger Nirkabel\",\"Vietnamese\":\"Sạc Không Dây\",\"Spanish\":\"Cargador inalámbrico\",\"Thai\":\"Wireless Charger\",\"Dutch\":\"Draadloze Oplader\"}",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sb30c9dc15ef84d02a720792bbb3fc363P.jpg",
+          "name": "Wireless Charger",
+          "region": "GLOBAL",
+          "type": "manual"
+        },
+        {
+          "groupId": 40000000452452,
+          "i18nName": "{\"Italian\":\"Caricabatterie da tavolo\",\"Russian\":\"Настольное зарядное устройство\",\"Polish\":\"Ładowarka stacjonarna\",\"Hebrew\":\"שולחן העבודה מטען\",\"Korean\":\"데스크탑 충전기\",\"German\":\"Desktop-Ladegerät\",\"Japanese\":\"デスクトップ充電器\",\"Turkish\":\"Masaüstü şarj cihazı\",\"English\":\"Desktop Charger \",\"Ukrainian\":\"Настольное зарядное устройство\",\"French\":\"Chargeur de bureau\",\"Arabic\":\"شاحن سطح المكتب\",\"Portuguese\":\"Carregador de mesa\",\"Indonesian\":\"Pengisi daya Desktop\",\"Vietnamese\":\"Bộ sạc để bàn\",\"Spanish\":\"Cargador de escritorio\",\"Thai\":\"ที่ชาร์จตั้งโต๊ะ\",\"Dutch\":\"Desktoplader\"}",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/Se515e5d6da37414e9db383ac640058fad.jpg",
+          "name": "Desktop Charger ",
+          "region": "GLOBAL",
+          "type": "manual"
+        },
+        {
+          "groupId": 517614456,
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S752beba6be4f493893696a7ecf3854c5L.jpg",
+          "name": "GaN Charger",
+          "region": "GLOBAL",
+          "type": "manual"
+        },
+        {
+          "groupId": 40000003867401,
+          "i18nName": "{\"Italian\":\"Ciabatta elettrica\",\"Russian\":\"Мощность полосы\",\"Polish\":\"Pasek zasilający\",\"Hebrew\":\"רצועת כוח\",\"Korean\":\"전원 스트립\",\"German\":\"Steckdosen leiste\",\"Japanese\":\"電源タップ\",\"Turkish\":\"Güç şeridi\",\"English\":\"Power Strip\",\"Ukrainian\":\"Мощность полосы\",\"French\":\"Bande de puissance\",\"Arabic\":\"قطاع الطاقة\",\"Portuguese\":\"Tira de energia\",\"Indonesian\":\"Strip daya\",\"Vietnamese\":\"Dây điện\",\"Spanish\":\"Regleta\",\"Thai\":\"สายไฟ\",\"Dutch\":\"Krachtstrip\"}",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S45105f51cd034d20a91afd8d3830222a8.jpg",
+          "name": "Power Strip",
+          "region": "GLOBAL",
+          "type": "manual"
+        },
+        {
+          "groupId": 40000007844223,
+          "i18nName": "{\"Italian\":\"Caricabatterie <45W\",\"Russian\":\"Зарядное устройство <45 Вт\",\"Polish\":\"<45W Ładowarka\",\"Hebrew\":\"<45w מטען\",\"Korean\":\"<45W 충전기\",\"German\":\"<45w Ladegerät\",\"Japanese\":\"<45w充電器\",\"Turkish\":\"<45W şarj cihazı\",\"English\":\"<45W Charger\",\"Ukrainian\":\"Зарядное устройство <45 Вт\",\"French\":\"<45W Chargeur\",\"Arabic\":\"شاحن أقل من 45 وات\",\"Portuguese\":\"Carregador <45W\",\"Indonesian\":\"<Pengisi daya 45W\",\"Vietnamese\":\"Bộ sạc <45W\",\"Spanish\":\"<45W Cargador\",\"Thai\":\"ที่ชาร์จ <45W\",\"Dutch\":\"<45W oplader\"}",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S110397df03fb43778c88c9e18eb2f7053.jpg",
+          "name": "<45W Charger",
+          "region": "GLOBAL",
+          "type": "manual"
+        },
+        {
+          "groupId": 40000007887261,
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sc76748d283564ddf9483a5673507aa5e9.jpg",
+          "name": "65W Charger",
+          "region": "GLOBAL",
+          "type": "manual"
+        },
+        {
+          "groupId": 40000008209289,
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sb408516dd0e34515a8a86972615c862dd.jpg",
+          "name": "100W Charger",
+          "region": "GLOBAL",
+          "type": "manual"
+        },
+        {
+          "groupId": 40000008142368,
+          "i18nName": "{\"Italian\":\"Caricabatterie da 140W\",\"Russian\":\"Зарядное устройство 140 Вт\",\"Polish\":\"Ładowarka 140W\",\"Hebrew\":\"מטען 140w\",\"Korean\":\"140W 충전기\",\"German\":\"140w Ladegerät\",\"Japanese\":\"140w充電器\",\"Turkish\":\"140W şarj cihazı\",\"English\":\"140W Charger\",\"Ukrainian\":\"Зарядное устройство 140 Вт\",\"French\":\"140W Chargeur\",\"Arabic\":\"شاحن BMW W\",\"Portuguese\":\"Carregador 140W\",\"Indonesian\":\"Pengisi daya 140W\",\"Vietnamese\":\"Sạc 140W\",\"Spanish\":\"140W Cargador\",\"Thai\":\"ที่ชาร์จ140W\",\"Dutch\":\"140W oplader\"}",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S94e86a55a6094d519f3bfc3d75614a011.jpg",
+          "name": "140W Charger",
+          "region": "GLOBAL",
+          "type": "manual"
+        }
+      ],
+      "groupId": 511350253,
+      "image": "https://ae-pic-a1.aliexpress-media.com/kf/He9e89a6d7fca4e13bc125d33fdf80defi.jpg",
+      "name": "Charger Zone",
+      "region": "GLOBAL",
+      "type": "manual"
+    },
+    {
+      "childList": [
+        {
+          "groupId": 40000007630073,
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sf7df5b3d029f4f799f167d137376c104F.jpg",
+          "name": "145W Power Bank",
+          "region": "GLOBAL",
+          "type": "manual"
+        },
+        {
+          "groupId": 40000000591716,
+          "i18nName": "{\"Italian\":\"<100W Power Bank\",\"Russian\":\"Внешний аккумулятор <100 Вт\",\"Polish\":\"<100W Power Bank\",\"Hebrew\":\"<בנק כוח w 100\",\"Korean\":\"<100W 전력은행>\",\"German\":\"<100w power bank\",\"Japanese\":\"<100wパワーバンク\",\"Turkish\":\"<100W güç bankası\",\"English\":\"<100W Power Bank\",\"Ukrainian\":\"Внешний аккумулятор <100 Вт\",\"French\":\"<Banque de puissance 100W\",\"Arabic\":\"بنك طاقة>-W\",\"Portuguese\":\"<Banco do poder 100W\",\"Indonesian\":\"<Bank daya 100W\",\"Vietnamese\":\"<100W ngân hàng điện\",\"Spanish\":\"<100W Banco de potencia\",\"Thai\":\"แบตเตอรี่สำรองขนาด <100W\",\"Dutch\":\"<100W powerbank\"}",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sea424a09fbe24d0a92f23b2d77e6932f5.jpg",
+          "name": "<100W Power Bank",
+          "region": "GLOBAL",
+          "type": "manual"
+        },
+        {
+          "groupId": 40000006863126,
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S951f9df7836f46629acd9788d44ffe74l.jpg",
+          "name": "45W Power Bank",
+          "region": "GLOBAL",
+          "type": "manual"
+        },
+        {
+          "groupId": 40000001452657,
+          "i18nName": "{\"Italian\":\"Power Bank da 30W\",\"Russian\":\"Банк силы 30W\",\"Polish\":\"Bank mocy 30W\",\"Hebrew\":\"בנק כוח 30w\",\"Korean\":\"30W 파워 뱅크\",\"German\":\"30w power bank\",\"Japanese\":\"30wパワーバンク\",\"Turkish\":\"30W güç bankası\",\"English\":\"30W Power Bank\",\"Ukrainian\":\"Банк силы 30W\",\"French\":\"Banque de la puissance 30W\",\"Arabic\":\"باور بانك 30 وات\",\"Portuguese\":\"Banco do poder 30W\",\"Indonesian\":\"Power Bank 30W\",\"Vietnamese\":\"30W ngân hàng điện\",\"Spanish\":\"Banco del poder 30W\",\"Thai\":\"แบตเตอรี่สำรอง30W\",\"Dutch\":\"30W powerbank\"}",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S3bb931f6add44c3cbd7df386edc7eb33k.jpg",
+          "name": "30W Power Bank",
+          "region": "GLOBAL",
+          "type": "manual"
+        },
+        {
+          "groupId": 515816770,
+          "i18nName": "{\"Italian\":\"<22.5W Power Bank\",\"Russian\":\"Внешний аккумулятор <22,5 Вт\",\"Polish\":\"<22.5W Power Bank\",\"Hebrew\":\"<בנק כוח w 22.5\",\"Korean\":\"<22.5W 전력은행>\",\"German\":\"<22,5 w power bank\",\"Japanese\":\"<22.5wパワーバンク\",\"Turkish\":\"<22.5W güç bankası\",\"English\":\"<22.5W Power Bank\",\"Ukrainian\":\"Внешний аккумулятор <22,5 Вт\",\"French\":\"<Banque de la puissance 22.5W\",\"Arabic\":\"بنك طاقة>-W\",\"Portuguese\":\"<Banco do poder 22.5W\",\"Indonesian\":\"<Bank daya 22.5W\",\"Vietnamese\":\"<22.5W ngân hàng điện\",\"Spanish\":\"<22,5 W Banco de energía\",\"Thai\":\"แบตเตอรี่สำรองขนาด <22.5W\",\"Dutch\":\"<22.5W powerbank\"}",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S0bd21fe9e1744d1c8d688b696bc98a92C.jpg",
+          "name": "<22.5W Power Bank",
+          "region": "GLOBAL",
+          "type": "manual"
+        },
+        {
+          "groupId": 40000007817285,
+          "i18nName": "{\"Italian\":\"> Power Bank da 20000mAh\",\"Russian\":\"> 20000mAh внешний аккумулятор\",\"Polish\":\"> 20000mAh Power Bank\",\"Hebrew\":\"> בנק החשמל 20000\",\"Korean\":\"> 20000mAh 전원 은행\",\"German\":\"> 20000mah power bank\",\"Japanese\":\"> 20000mahパワーバンク\",\"Turkish\":\"> 20000mAh güç bankası\",\"English\":\"> 20000mAh Power Bank\",\"Ukrainian\":\"> 20000mAh внешний аккумулятор\",\"French\":\"> Banque de puissance 20000mAh\",\"Arabic\":\"> ، باور بنك mAh\",\"Portuguese\":\"> Banco do poder 20000mAh\",\"Indonesian\":\"Bank daya> 20000mAh\",\"Vietnamese\":\"> 20000mAh ngân hàng điện\",\"Spanish\":\"> Banco de la energía 20000mAh\",\"Thai\":\"พาวเวอร์แบงค์> 20000mAh\",\"Dutch\":\"> 20000mAh Power Bank\"}",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S5dbe4880e50444248cf1e12b6314f7bcz.jpg",
+          "name": "> 20000mAh Power Bank",
+          "region": "GLOBAL",
+          "type": "manual"
+        },
+        {
+          "groupId": 40000007463322,
+          "i18nName": "{\"Italian\":\"Power Bank da 20000mAh\",\"Russian\":\"20000mAh Банк питания\",\"Polish\":\"20000mAh Power Bank\",\"Hebrew\":\"20000 בנק כוח מ\",\"Korean\":\"20000mAh 전원 은행\",\"German\":\"20000mah power bank\",\"Japanese\":\"20000mahパワーバンク\",\"Turkish\":\"20000mAh güç bankası\",\"English\":\"20000mAh Power Bank\",\"Ukrainian\":\"20000mAh Банк питания\",\"French\":\"Banque de la puissance 20000mAh\",\"Arabic\":\"بنك طاقة ، ، mAh\",\"Portuguese\":\"Banco do poder 20000mAh\",\"Indonesian\":\"Bank daya 20000mAh\",\"Vietnamese\":\"20000mAh ngân hàng điện\",\"Spanish\":\"Banco de la energía 20000mAh\",\"Thai\":\"พาวเวอร์แบงค์20000มิลลิแอมป์ชั่วโมง\",\"Dutch\":\"20000mAh powerbank\"}",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/Se1614fb3c7984fadb385d212bc99b779q.jpg",
+          "name": "20000mAh Power Bank",
+          "region": "GLOBAL",
+          "type": "manual"
+        },
+        {
+          "groupId": 40000007463321,
+          "i18nName": "{\"Italian\":\"<10000mAh Power Bank\",\"Russian\":\"Банк питания <10000mAh\",\"Polish\":\"<10000mAh Power Bank\",\"Hebrew\":\"<בנק כוח mah 10000mah\",\"Korean\":\"<10000mAh 전력은행>\",\"German\":\"<10000mah power bank\",\"Japanese\":\"<10000mahパワーバンク\",\"Turkish\":\"<10000mAh güç bankası\",\"English\":\"<10000mAh Power Bank\",\"Ukrainian\":\"Банк питания <10000mAh\",\"French\":\"<Banque de la puissance 10000mAh\",\"Arabic\":\"بنك طاقة> ، mAh\",\"Portuguese\":\"<Banco do poder 10000mAh\",\"Indonesian\":\"<Bank daya 10000mAh\",\"Vietnamese\":\"<10000mAh ngân hàng điện\",\"Spanish\":\"<Banco de la energía 10000mAh\",\"Thai\":\"แบตเตอรี่สำรองขนาด <10000mAh\",\"Dutch\":\"<10000mAh powerbank\"}",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/Se57d5478651a4e5baaada8fad7b99b9ar.jpg",
+          "name": "<10000mAh Power Bank",
+          "region": "GLOBAL",
+          "type": "manual"
+        },
+        {
+          "groupId": 517614471,
+          "i18nName": "{\"Italian\":\"Power Bank magnetico\",\"Russian\":\"Магнитный банк силы\",\"Polish\":\"Magnetyczny bank mocy\",\"Hebrew\":\"בנק כוח מגנטי\",\"Korean\":\"마그네틱 파워 뱅크\",\"German\":\"Magnetische Power bank\",\"Japanese\":\"磁気パワーバンク\",\"Turkish\":\"Manyetik güç bankası\",\"English\":\"Magnetic Power Bank\",\"Ukrainian\":\"Магнитный банк силы\",\"French\":\"Banque magnétique de puissance\",\"Arabic\":\"باور بنك مغناطيسي\",\"Portuguese\":\"Banco magnético do poder\",\"Indonesian\":\"Power Bank magnetik\",\"Vietnamese\":\"Ngân hàng điện từ\",\"Spanish\":\"Banco de energía magnética\",\"Thai\":\"พาวเวอร์แบงค์แม่เหล็ก\",\"Dutch\":\"Magnetische powerbank\"}",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sd7e3cb2204ef46a88f76f9704c1d95fdu.jpg",
+          "name": "Magnetic Power Bank",
+          "region": "GLOBAL",
+          "type": "manual"
+        }
+      ],
+      "groupId": 515807725,
+      "image": "https://ae-pic-a1.aliexpress-media.com/kf/He9e89a6d7fca4e13bc125d33fdf80defi.jpg",
+      "name": "Power Bank",
+      "region": "GLOBAL",
+      "type": "manual"
+    },
+    {
+      "childList": [
+        {
+          "groupId": 40000008110312,
+          "i18nName": "{\"Italian\":\"Cavo di tipo C da 240W\",\"Russian\":\"Кабель 240 Вт типа C\",\"Polish\":\"Kabel 240W typu C\",\"Hebrew\":\"240w כבל c\",\"Korean\":\"240W 유형 C 케이블\",\"German\":\"240w Typ c Kabel\",\"Japanese\":\"240wタイプcケーブル\",\"Turkish\":\"240W C tipi kablo\",\"English\":\"240W Type C Cable\",\"Ukrainian\":\"Кабель 240 Вт типа C\",\"French\":\"240W Type C Câble\",\"Arabic\":\"كابل من النوع C W\",\"Portuguese\":\"Cabo Tipo C 240W\",\"Indonesian\":\"Kabel 240W Tipe C\",\"Vietnamese\":\"240W Loại C Cáp\",\"Spanish\":\"240W tipo cable de C\",\"Thai\":\"สายเคเบิล240W Type C\",\"Dutch\":\"240W Type C Kabel\"}",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S57eb61ea955d41029ad72f3aa65d8febQ.jpg",
+          "name": "240W Type C Cable",
+          "region": "GLOBAL",
+          "type": "manual"
+        },
+        {
+          "groupId": 516445253,
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sd7daf003948d41c6864f95d1c41484edL.jpg",
+          "name": "100W Type C Cable",
+          "region": "GLOBAL",
+          "type": "manual"
+        },
+        {
+          "groupId": 517951895,
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sb4f7836c05c64c3aa9546b0a50af16adO.jpg",
+          "name": "For iPhone Cable",
+          "region": "GLOBAL",
+          "type": "manual"
+        },
+        {
+          "groupId": 511415530,
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/Saf6ebb8b3d5b4a308b8fcd9a5dfd2a67U.jpg",
+          "name": "USB Type C Cable",
+          "region": "GLOBAL",
+          "type": "manual"
+        },
+        {
+          "groupId": 511229753,
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S83859fc00d1b447a9798e33ad8f35c49g.jpg",
+          "name": "All in One USB Cable",
+          "region": "GLOBAL",
+          "type": "manual"
+        },
+        {
+          "groupId": 517629880,
+          "i18nName": "{\"Italian\":\"Cavo retrattile\",\"Russian\":\"Выдвижной кабель\",\"Polish\":\"Kabel chowany\",\"Hebrew\":\"כבל נשלף\",\"Korean\":\"개폐식 케이블\",\"German\":\"Einziehbares Kabel\",\"Japanese\":\"格納式ケーブル\",\"Turkish\":\"Geri çekilebilir kablo\",\"English\":\"Retractable Cable\",\"Ukrainian\":\"Выдвижной кабель\",\"French\":\"Câble rétractable\",\"Arabic\":\"كبل قابل للسحب\",\"Portuguese\":\"Cabo retrátil\",\"Indonesian\":\"Kabel yang dapat ditarik\",\"Vietnamese\":\"Cáp có thể thu vào\",\"Spanish\":\"Cable retráctil\",\"Thai\":\"สายเคเบิลยืดหดได้\",\"Dutch\":\"Intrekbare kabel\"}",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S4a96cb566ef94b1681cdf2ed448267ddu.jpg",
+          "name": "Retractable Cable",
+          "region": "GLOBAL",
+          "type": "manual"
+        },
+        {
+          "groupId": 40000006421178,
+          "i18nName": "{\"Italian\":\"Altro\",\"Russian\":\"Другое\",\"Polish\":\"Pozostałe\",\"Hebrew\":\"אחרים\",\"Korean\":\"기타\",\"German\":\"Anderes\",\"Japanese\":\"その他\",\"Turkish\":\"Diğer\",\"English\":\"Other\",\"Ukrainian\":\"Другое\",\"French\":\"Autre\",\"Arabic\":\"آخر\",\"Portuguese\":\"Outro\",\"Indonesian\":\"Lainnya\",\"Vietnamese\":\"Khác\",\"Spanish\":\"Otro\",\"Thai\":\"อื่นๆ\",\"Dutch\":\"Anders\"}",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S71117dc02643439e8c730dbafdce60228.jpg",
+          "name": "Other",
+          "region": "GLOBAL",
+          "type": "manual"
+        }
+      ],
+      "groupId": 511419654,
+      "image": "https://ae-pic-a1.aliexpress-media.com/kf/He9e89a6d7fca4e13bc125d33fdf80defi.jpg",
+      "name": "USB Cables",
+      "region": "GLOBAL",
+      "type": "manual"
+    },
+    {
+      "childList": [
+        {
+          "groupId": 40000008110315,
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sfeeeee90afcd4310b597991c37085919C.jpg",
+          "name": "Docking Station",
+          "region": "GLOBAL",
+          "type": "manual"
+        },
+        {
+          "groupId": 515816826,
+          "i18nName": "{\"Italian\":\"Hub USB e Hub di tipo C\",\"Russian\":\"USB-концентратор и концентратор Type-C\",\"Polish\":\"Koncentrator USB i koncentrator type-c\",\"Hebrew\":\"USB Hub & סוג-C Hub\",\"Korean\":\"USB 허브 및 c형 허브\",\"German\":\"USB Hub & Typ-C Hub\",\"Japanese\":\"USBハブとタイプcハブ\",\"Turkish\":\"USB Hub tip-c Hub\",\"English\":\"USB Hub & Type-C Hub\",\"Ukrainian\":\"USB-концентратор и концентратор Type-C\",\"French\":\"Hub d'usb et Hub de type-c\",\"Arabic\":\"محور USB و محور Type-C\",\"Portuguese\":\"Hub usb & tipo c hub\",\"Indonesian\":\"USB Hub & Type C Hub\",\"Vietnamese\":\"USB Hub & Type-C Hub\",\"Spanish\":\"Hub USB y Hub tipo C\",\"Thai\":\"ฮับ USB Type-C Hub\",\"Dutch\":\"Usb Hub & Type-C Hub\"}",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S1f196c16a9f547089684471924427a90I.jpg",
+          "name": "USB Hub & Type-C Hub",
+          "region": "GLOBAL",
+          "type": "manual"
+        },
+        {
+          "groupId": 40000002571063,
+          "i18nName": "{\"Italian\":\"Penna stilo per iPad\",\"Russian\":\"Стилус ручка для iPad\",\"Polish\":\"Rysik do iPada\",\"Hebrew\":\"עט עט עט איפאד\",\"Korean\":\"아이 패드 용 스타일러스 펜\",\"German\":\"Stylus stift für ipad\",\"Japanese\":\"Ipadのためのスタイラスのペン\",\"Turkish\":\"IPad için Stylus kalem\",\"English\":\"Stylus Pen for iPad\",\"Ukrainian\":\"Стилус ручка для iPad\",\"French\":\"Stylet pour iPad\",\"Arabic\":\"قلم ستيلوس لباد\",\"Portuguese\":\"Caneta Stylus para iPad\",\"Indonesian\":\"Stylus Pen for iPad\",\"Vietnamese\":\"Bút Stylus cho iPad\",\"Spanish\":\"Stylus Pen para iPad\",\"Thai\":\"ปากกาสไตลัสสำหรับ iPad\",\"Dutch\":\"Stylus Pen voor iPad\"}",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S62f630b4648341508d81142813719422c.jpg",
+          "name": "Stylus Pen for iPad",
+          "region": "GLOBAL",
+          "type": "manual"
+        },
+        {
+          "groupId": 40000005726089,
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S34365889f4b64c4a826f004e3f607003X.jpg",
+          "name": "Computer Screen Light",
+          "region": "GLOBAL",
+          "type": "manual"
+        },
+        {
+          "groupId": 40000003992259,
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S07ac2cc026c54bf0a7f3091ea8e603c57.jpg",
+          "name": "Mouse & Keyboard ",
+          "region": "GLOBAL",
+          "type": "manual"
+        },
+        {
+          "groupId": 40000004789402,
+          "i18nName": "{\"Italian\":\"Supporto per Tablet e Laptop\",\"Russian\":\"Планшет & ноутбук стенд\",\"Polish\":\"Stojak na tablet i laptop\",\"Hebrew\":\"מחשב לוח & מחשב נייד\",\"Korean\":\"태블릿 및 노트북 스탠드\",\"German\":\"Tablet & Laptop-Ständer\",\"Japanese\":\"タブレット & ノートパソコンスタンド\",\"Turkish\":\"Tablet ve dizüstü bilgisayar standı\",\"English\":\"Tablet & Laptop Stand\",\"Ukrainian\":\"Планшет & ноутбук стенд\",\"French\":\"Tablette et support d'ordinateur portable\",\"Arabic\":\"حامل للكمبيوتر اللوحي والكمبيوتر المحمول\",\"Portuguese\":\"Tablet e Laptop Stand\",\"Indonesian\":\"Penyangga Tablet & Laptop\",\"Vietnamese\":\"Máy tính bảng & máy tính xách tay đứng\",\"Spanish\":\"Tablet & Laptop Stand\",\"Thai\":\"ขาตั้งแท็บเล็ต & แล็ปท็อป\",\"Dutch\":\"Tablet-en laptopstandaard\"}",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S6066e026a7724aec89180b1466234bd3g.jpg",
+          "name": "Tablet & Laptop Stand",
+          "region": "GLOBAL",
+          "type": "manual"
+        }
+      ],
+      "groupId": 509663105,
+      "image": "https://ae-pic-a1.aliexpress-media.com/kf/He9e89a6d7fca4e13bc125d33fdf80defi.jpg",
+      "name": "Computer & Office",
+      "region": "GLOBAL",
+      "type": "manual"
+    },
+    {
+      "childList": [
+        {
+          "groupId": 40000002211497,
+          "i18nName": "{\"Italian\":\"Caricabatteria da auto\",\"Russian\":\"Автомобильное зарядное устройство\",\"Polish\":\"Ładowarka samochodowa\",\"Hebrew\":\"רכב מטען\",\"Korean\":\"자동차 충전기\",\"German\":\"Auto Ladegerät\",\"Japanese\":\"車の充電器\",\"Turkish\":\"Araç şarj cihazı\",\"English\":\"Car Charger\",\"Ukrainian\":\"Автомобильное зарядное устройство\",\"French\":\"Chargeur de voiture\",\"Arabic\":\"سيارة شاحن\",\"Portuguese\":\"Carregador de carro\",\"Indonesian\":\"Charger Mobil\",\"Vietnamese\":\"Sạc Xe Hơi\",\"Spanish\":\"Cargador de coche\",\"Thai\":\"Car Charger\",\"Dutch\":\"Autolader\"}",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S0956e64e43694247b1f73ad505922ff2v.jpg",
+          "name": "Car Charger",
+          "region": "GLOBAL",
+          "type": "manual"
+        },
+        {
+          "groupId": 40000001794197,
+          "i18nName": "{\"Italian\":\"Supporto per auto\",\"Russian\":\"Автомобильный держатель\",\"Polish\":\"Uchwyt samochodowy\",\"Hebrew\":\"מחזיק מכוניות\",\"Korean\":\"자동차 홀더\",\"German\":\"Auto halter\",\"Japanese\":\"カーホルダー\",\"Turkish\":\"Araba tutucu\",\"English\":\"Car Holder\",\"Ukrainian\":\"Автомобильный держатель\",\"French\":\"Titulaire de la voiture\",\"Arabic\":\"حامل السيارة\",\"Portuguese\":\"Suporte do carro\",\"Indonesian\":\"Pegangan mobil\",\"Vietnamese\":\"Giá đỡ ô tô\",\"Spanish\":\"Tenedor del coche\",\"Thai\":\"ที่ยึดในรถ\",\"Dutch\":\"Autohouder\"}",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S20c248be2d0843f9859849f04e1ae5e5U.jpg",
+          "name": "Car Holder",
+          "region": "GLOBAL",
+          "type": "manual"
+        }
+      ],
+      "groupId": 512993292,
+      "image": "https://ae-pic-a1.aliexpress-media.com/kf/He9e89a6d7fca4e13bc125d33fdf80defi.jpg",
+      "name": "Car Accessories",
+      "region": "GLOBAL",
+      "type": "manual"
+    },
+    {
+      "childList": [
+        {
+          "groupId": 516923643,
+          "i18nName": "{\"Italian\":\"Luci e illuminazione\",\"Russian\":\"Свет & Освещение\",\"Polish\":\"Światła i oświetlenie\",\"Hebrew\":\"תאורה ותאורה\",\"Korean\":\"조명 및 조명\",\"German\":\"Leuchten & Beleuchtung\",\"Japanese\":\"ライト & 照明\",\"Turkish\":\"Işıklar ve aydınlatma\",\"English\":\"Lights & Lighting\",\"Ukrainian\":\"Свет & Освещение\",\"French\":\"Lumières & Éclairage\",\"Arabic\":\"الأضواء والإضاءة\",\"Portuguese\":\"Luzes & Iluminação\",\"Indonesian\":\"Lampu & pencahayaan\",\"Vietnamese\":\"Đèn & chiếu sáng\",\"Spanish\":\"Luces & Iluminación\",\"Thai\":\"ไฟและอุปกรณ์ให้แสงสว่าง\",\"Dutch\":\"Verlichting en verlichting\"}",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S4ac7951169674a2797749f3839600148q.jpg",
+          "name": "Lights & Lighting",
+          "region": "GLOBAL",
+          "type": "manual"
+        },
+        {
+          "groupId": 40000008077123,
+          "i18nName": "{\"Italian\":\"Timer digitale\",\"Russian\":\"Цифровой таймер\",\"Polish\":\"Timer cyfrowy\",\"Hebrew\":\"טיימר דיגיטלי\",\"Korean\":\"디지털 타이머\",\"German\":\"Digitaler Timer\",\"Japanese\":\"デジタルタイマー\",\"Turkish\":\"Dijital zamanlayıcı\",\"English\":\"Digital Timer\",\"Ukrainian\":\"Цифровой таймер\",\"French\":\"Minuterie numérique\",\"Arabic\":\"مؤقت رقمي\",\"Portuguese\":\"Temporizador digital\",\"Indonesian\":\"Timer Digital\",\"Vietnamese\":\"Hẹn Giờ Kỹ thuật số\",\"Spanish\":\"Temporizador digital\",\"Thai\":\"ตัวจับเวลาแบบดิจิตอล\",\"Dutch\":\"Digitale timer\"}",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/Se2d2b2e5285d4ba2ae47623feafc6a93o.jpg",
+          "name": "Digital Timer",
+          "region": "GLOBAL",
+          "type": "manual"
+        },
+        {
+          "groupId": 516906296,
+          "i18nName": "{\"Italian\":\"Rilevatore di telecamere\",\"Russian\":\"Детектор камеры\",\"Polish\":\"Wykrywacz kamery\",\"Hebrew\":\"גלאי מצלמה\",\"Korean\":\"카메라 탐지기\",\"German\":\"Kamera detektor\",\"Japanese\":\"カメラ検出器\",\"Turkish\":\"Kamera dedektörü\",\"English\":\"Camera Detector\",\"Ukrainian\":\"Детектор камеры\",\"French\":\"Détecteur de caméra\",\"Arabic\":\"كاشف الكاميرا\",\"Portuguese\":\"Detector câmera\",\"Indonesian\":\"Detektor kamera\",\"Vietnamese\":\"Máy dò camera\",\"Spanish\":\"Detector de cámara\",\"Thai\":\"เครื่องตรวจจับกล้อง\",\"Dutch\":\"Camera Detector\"}",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S5461c35824ee4a4b9b54a0d2ff2d69c4l.png",
+          "name": "Camera Detector",
+          "region": "GLOBAL",
+          "type": "manual"
+        }
+      ],
+      "groupId": 515820972,
+      "i18nName": "{\"Italian\":\"Casa, sicurezza e luci\",\"Russian\":\"Главная & Безопасность & Свет\",\"Polish\":\"Dom i ochrona i światła\",\"Hebrew\":\"בית ואבטחה ואורות\",\"Korean\":\"홈 & 보안 & 조명\",\"German\":\"Zuhause & Sicherheit & Lichter\",\"Japanese\":\"ホーム & セキュリティ & ライト\",\"Turkish\":\"Ev ve güvenlik ve işıklar\",\"English\":\"Home & Security & Lights\",\"Ukrainian\":\"Главная & Безопасность & Свет\",\"French\":\"Maison & Sécurité & Lumières\",\"Arabic\":\"المنزل والأمن والأضواء\",\"Portuguese\":\"Casa e Segurança e Luzes\",\"Indonesian\":\"Rumah & keamanan & lampu\",\"Vietnamese\":\"Nhà & an ninh & đèn\",\"Spanish\":\"Hogar & Seguridad & Luces\",\"Thai\":\"บ้าน & ความปลอดภัย & ไฟ\",\"Dutch\":\"Huis en beveiliging en verlichting\"}",
+      "image": "https://ae-pic-a1.aliexpress-media.com/kf/He9e89a6d7fca4e13bc125d33fdf80defi.jpg",
+      "name": "Home & Security & Lights",
+      "region": "GLOBAL",
+      "type": "manual"
+    }
+  ]
+}
