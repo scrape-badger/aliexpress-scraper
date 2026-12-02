@@ -21,7 +21,7 @@
     }
   },
   "rating": 4.9,
-  "review_count": 2766,
+  "review_count": 2770,
   "sold_text": "10,000+ sold",
   "selected_sku_id": "12000056134209972",
   "sku_properties": [
@@ -105,7 +105,7 @@
       "skuAttr": "200007763:201336100;200009208:200042299#White EU Plug",
       "skuId": 12000056134209972,
       "skuIdStr": "12000056134209972",
-      "skuStock": 227
+      "skuStock": 221
     },
     {
       "path": "200009208:200049151;200007763:201336100",
@@ -113,7 +113,7 @@
       "skuAttr": "200007763:201336100;200009208:200049151#Blue EU Plug",
       "skuId": 12000056134209972,
       "skuIdStr": "12000056134209973",
-      "skuStock": 99
+      "skuStock": 96
     },
     {
       "path": "200009208:200734398;200007763:201336100",
@@ -121,7 +121,7 @@
       "skuAttr": "200007763:201336100;200009208:200734398#Purple EU Plug",
       "skuId": 12000056134209974,
       "skuIdStr": "12000056134209974",
-      "skuStock": 82
+      "skuStock": 80
     },
     {
       "path": "200009208:200018279;200007763:201336100",
@@ -129,7 +129,7 @@
       "skuAttr": "200007763:201336100;200009208:200018279#Black EU Plug",
       "skuId": 12000056134209972,
       "skuIdStr": "12000056134209971",
-      "skuStock": 571
+      "skuStock": 569
     }
   ],
   "prices": {
@@ -285,10 +285,10 @@
           "guaranteedDeliveryTime": 60,
           "etaVersionDisplayType": "deliveryDateInterval",
           "freightCommitDay": "75",
-          "etaTraceId": "10#15#ALGORITHM#1797022575079#1797454575079#CAINIAO_FULFILLMENT_STD#SZS001#CN#1796158575079#NON#POP#NON#NON#US#228#1d961f4a27ae77fe6341a0c246a36e3f_20261130#922569780000000000#",
+          "etaTraceId": "10#15#ALGORITHM#1797034061820#1797466061820#CAINIAO_FULFILLMENT_STD#SZS001#CN#1796170061820#NON#POP#NON#NON#US#228#1d961f4a27ae77fe6341a0c246a36e3f_20261130#922569780000000000#",
           "delayCompensationAmountDisplay": "$1.00",
           "etaVersionStrategyId": 98,
-          "gtpEtaTraceId": "10#15#ALGORITHM#1797022575079#1797454575079#CAINIAO_FULFILLMENT_STD#SZS001#CN#1796158575079#NON#POP#NON#NON#US#228#1d961f4a27ae77fe6341a0c246a36e3f_20261130#922569780000000000#",
+          "gtpEtaTraceId": "10#15#ALGORITHM#1797034061820#1797466061820#CAINIAO_FULFILLMENT_STD#SZS001#CN#1796170061820#NON#POP#NON#NON#US#228#1d961f4a27ae77fe6341a0c246a36e3f_20261130#922569780000000000#",
           "workDayOneFiveBeforeCutTime": "no",
           "delayCompensationType": "delivery",
           "itemId": 1005011551096285,
@@ -307,7 +307,7 @@
           "deliveryProviderName": "Aliexpress Selection Standard",
           "useTimeType": "algorithm",
           "subWarehouseType": "AE_China_Warehouse",
-          "utParams": "{\"aplId\":\"10460\",\"aplLaneOrder\":1,\"aplLevelCode\":\"MODERATE\",\"aplLogisticsAttribute\":\"GENERAL\",\"aplPackageType\":\"SMALL\",\"aplVersionId\":\"20260727152108\",\"buyerId\":0,\"categoryId\":410204,\"cmd\":false,\"crowdTypes\":\"{\\\"eta_sensitive_tag\\\":\\\"-730838169\\\",\\\"shipping_cost_sensitive\\\":\\\"-1315857875\\\"}\",\"currency\":\"USD\",\"deliveryDate\":\"2026-12-16\",\"deliveryDateMin\":\"2026-12-11\",\"deliveryDayMax\":15,\"deliveryDayMin\":10,\"fAmount\":0.0,\"fCurrency\":\"USD\",\"gtpEtaTraceId\":\"10#15#ALGORITHM#1797022575079#1797454575079#CAINIAO_FULFILLMENT_STD#SZS001#CN#1796158575079#NON#POP#NON#NON#US#228#1d961f4a27ae77fe6341a0c246a36e3f_20261130#922569780000000000#\",\"itemId\":1005011551096285,\"preOrder\":false,\"productId\":1005011551096285,\"provider\":\"operator\",\"serviceName\":\"CAINIAO_FULFILLMENT_STD\",\"shipFrom\":\"CN\",\"shipToCountry\":\"US\",\"shipToStateCode\":\"922569780000000000\",\"shippingFee\":\"0\",\"traceId\":\"0b88ab6717961585748714369e0f17\",\"trackingAvailable\":true,\"warehouseCode\":\"SZS001\"}",
+          "utParams": "{\"aplId\":\"10460\",\"aplLaneOrder\":1,\"aplLevelCode\":\"MODERATE\",\"aplLogisticsAttribute\":\"GENERAL\",\"aplPackageType\":\"SMALL\",\"aplVersionId\":\"20260727152108\",\"buyerId\":0,\"categoryId\":410204,\"cmd\":false,\"crowdTypes\":\"{\\\"eta_sensitive_tag\\\":\\\"-730838169\\\",\\\"shipping_cost_sensitive\\\":\\\"-1315857875\\\"}\",\"currency\":\"USD\",\"deliveryDate\":\"2026-12-16\",\"deliveryDateMin\":\"2026-12-11\",\"deliveryDayMax\":15,\"deliveryDayMin\":10,\"fAmount\":0.0,\"fCurrency\":\"USD\",\"gtpEtaTraceId\":\"10#15#ALGORITHM#1797034061820#1797466061820#CAINIAO_FULFILLMENT_STD#SZS001#CN#1796170061820#NON#POP#NON#NON#US#228#1d961f4a27ae77fe6341a0c246a36e3f_20261130#922569780000000000#\",\"itemId\":1005011551096285,\"preOrder\":false,\"productId\":1005011551096285,\"provider\":\"operator\",\"serviceName\":\"CAINIAO_FULFILLMENT_STD\",\"shipFrom\":\"CN\",\"shipToCountry\":\"US\",\"shipToStateCode\":\"922569780000000000\",\"shippingFee\":\"0\",\"traceId\":\"0b884b4717961700616805536e1011\",\"trackingAvailable\":true,\"warehouseCode\":\"SZS001\"}",
           "warehouseCode": "SZS001",
           "existEtaMinTime": "yes",
           "dayOfWeek": "Wednesday",
@@ -318,7 +318,7 @@
           "company": "AliExpress Selection Standard",
           "deliveryDate": "Dec. 16",
           "passiveDelayCompensationDelayDisplay": "visible",
-          "quantity": 227,
+          "quantity": 221,
           "leadTimeType": "select_wh",
           "showMoreCount": 100,
           "existEtaMaxTime": "yes",
@@ -499,10 +499,10 @@
           "guaranteedDeliveryTime": 60,
           "etaVersionDisplayType": "deliveryDateInterval",
           "freightCommitDay": "75",
-          "etaTraceId": "10#15#ALGORITHM#1797022575079#1797454575079#CAINIAO_FULFILLMENT_STD#SZS001#CN#1796158575079#NON#POP#NON#NON#US#228#1d961f4a27ae77fe6341a0c246a36e3f_20261130#922569780000000000#",
+          "etaTraceId": "10#15#ALGORITHM#1797034061820#1797466061820#CAINIAO_FULFILLMENT_STD#SZS001#CN#1796170061820#NON#POP#NON#NON#US#228#1d961f4a27ae77fe6341a0c246a36e3f_20261130#922569780000000000#",
           "delayCompensationAmountDisplay": "$1.00",
           "etaVersionStrategyId": 98,
-          "gtpEtaTraceId": "10#15#ALGORITHM#1797022575079#1797454575079#CAINIAO_FULFILLMENT_STD#SZS001#CN#1796158575079#NON#POP#NON#NON#US#228#1d961f4a27ae77fe6341a0c246a36e3f_20261130#922569780000000000#",
+          "gtpEtaTraceId": "10#15#ALGORITHM#1797034061820#1797466061820#CAINIAO_FULFILLMENT_STD#SZS001#CN#1796170061820#NON#POP#NON#NON#US#228#1d961f4a27ae77fe6341a0c246a36e3f_20261130#922569780000000000#",
           "workDayOneFiveBeforeCutTime": "no",
           "delayCompensationType": "delivery",
           "itemId": 1005011551096285,
@@ -521,7 +521,7 @@
           "deliveryProviderName": "Aliexpress Selection Standard",
           "useTimeType": "algorithm",
           "subWarehouseType": "AE_China_Warehouse",
-          "utParams": "{\"aplId\":\"10460\",\"aplLaneOrder\":1,\"aplLevelCode\":\"MODERATE\",\"aplLogisticsAttribute\":\"GENERAL\",\"aplPackageType\":\"SMALL\",\"aplVersionId\":\"20260727152108\",\"buyerId\":0,\"categoryId\":410204,\"cmd\":false,\"crowdTypes\":\"{\\\"eta_sensitive_tag\\\":\\\"-730838169\\\",\\\"shipping_cost_sensitive\\\":\\\"-1315857875\\\"}\",\"currency\":\"USD\",\"deliveryDate\":\"2026-12-16\",\"deliveryDateMin\":\"2026-12-11\",\"deliveryDayMax\":15,\"deliveryDayMin\":10,\"fAmount\":0.0,\"fCurrency\":\"USD\",\"gtpEtaTraceId\":\"10#15#ALGORITHM#1797022575079#1797454575079#CAINIAO_FULFILLMENT_STD#SZS001#CN#1796158575079#NON#POP#NON#NON#US#228#1d961f4a27ae77fe6341a0c246a36e3f_20261130#922569780000000000#\",\"itemId\":1005011551096285,\"preOrder\":false,\"productId\":1005011551096285,\"provider\":\"operator\",\"serviceName\":\"CAINIAO_FULFILLMENT_STD\",\"shipFrom\":\"CN\",\"shipToCountry\":\"US\",\"shipToStateCode\":\"922569780000000000\",\"shippingFee\":\"0\",\"traceId\":\"0b88ab6717961585748714369e0f17\",\"trackingAvailable\":true,\"warehouseCode\":\"SZS001\"}",
+          "utParams": "{\"aplId\":\"10460\",\"aplLaneOrder\":1,\"aplLevelCode\":\"MODERATE\",\"aplLogisticsAttribute\":\"GENERAL\",\"aplPackageType\":\"SMALL\",\"aplVersionId\":\"20260727152108\",\"buyerId\":0,\"categoryId\":410204,\"cmd\":false,\"crowdTypes\":\"{\\\"eta_sensitive_tag\\\":\\\"-730838169\\\",\\\"shipping_cost_sensitive\\\":\\\"-1315857875\\\"}\",\"currency\":\"USD\",\"deliveryDate\":\"2026-12-16\",\"deliveryDateMin\":\"2026-12-11\",\"deliveryDayMax\":15,\"deliveryDayMin\":10,\"fAmount\":0.0,\"fCurrency\":\"USD\",\"gtpEtaTraceId\":\"10#15#ALGORITHM#1797034061820#1797466061820#CAINIAO_FULFILLMENT_STD#SZS001#CN#1796170061820#NON#POP#NON#NON#US#228#1d961f4a27ae77fe6341a0c246a36e3f_20261130#922569780000000000#\",\"itemId\":1005011551096285,\"preOrder\":false,\"productId\":1005011551096285,\"provider\":\"operator\",\"serviceName\":\"CAINIAO_FULFILLMENT_STD\",\"shipFrom\":\"CN\",\"shipToCountry\":\"US\",\"shipToStateCode\":\"922569780000000000\",\"shippingFee\":\"0\",\"traceId\":\"0b884b4717961700616805536e1011\",\"trackingAvailable\":true,\"warehouseCode\":\"SZS001\"}",
           "warehouseCode": "SZS001",
           "existEtaMinTime": "yes",
           "dayOfWeek": "Wednesday",
@@ -532,7 +532,7 @@
           "company": "AliExpress Selection Standard",
           "deliveryDate": "Dec. 16",
           "passiveDelayCompensationDelayDisplay": "visible",
-          "quantity": 227,
+          "quantity": 221,
           "leadTimeType": "select_wh",
           "showMoreCount": 100,
           "existEtaMaxTime": "yes",
@@ -1141,7 +1141,7 @@
       "maxBuyCount": 1
     },
     "title": "Qty",
-    "totalAvailableInventory": 979
+    "totalAvailableInventory": 966
   },
   "services": {
     "AFTER_SALE_SERVICE_BLOCK": {

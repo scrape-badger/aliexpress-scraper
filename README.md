@@ -165,7 +165,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/search.mjs) · [cURL](examples/curl/search.sh) · [Output sample](output-samples/search.json) (333 KB)
+[Node.js](examples/nodejs/search.mjs) · [cURL](examples/curl/search.sh) · [Output sample](output-samples/search.json) (302 KB)
 
 ### Get product details
 
@@ -392,21 +392,21 @@ A real response from `GET /v1/aliexpress/search`, trimmed to the first items of 
 {
   "products": [
     {
-      "product_id": "3256806300671961",
-      "title": "GaN Fast Charging 65W USB Type C Charger EU KR PD 3.0 Quick Charge Wall For Phone Adapter For iPhone 15 Xiaomi Huawei Samsung",
-      "url": "https://www.aliexpress.com/item/3256806300671961.html",
-      "sku_id": "12000044117719213",
-      "price": 1.09,
+      "product_id": "3256813376741572",
+      "title": "65W GaN 2‑Port USB‑C Wall Charger US/EU Plug PD Quick Power Adapter for iPhone 18 17 16 15 Pro Max Samsung Xiaomi Android Phone",
+      "url": "https://www.aliexpress.com/item/3256813376741572.html",
+      "sku_id": "12000061437285893",
+      "price": 2.33,
       "original_price": null,
-      "formatted_price": "US $1.09",
+      "formatted_price": "US $2.33",
       "currency": "USD",
-      "discount_percent": 82.0,
+      "discount_percent": 53.0,
       "images": [
-        "https://ae-pic-a1.aliexpress-media.com/kf/Se465e9fc271e4f44acdcdfac8a5cb341i.jpg"
+        "https://ae-pic-a1.aliexpress-media.com/kf/S3dcc34552b3d49c0b45edb96348111ebh.jpg"
       ],
-      "rating": 4.0,
-      "sold_count": 45051,
-      "sold_text": "40K+ sold",
+      "rating": 4.9,
+      "sold_count": 529,
+      "sold_text": "529 sold",
       "store_name": null,
       "ship_from": "CN",
       "category_ids": [
@@ -433,11 +433,11 @@ A real response from `GET /v1/aliexpress/search`, trimmed to the first items of 
       "choice": true,
       "delivery_min_days": 7,
       "delivery_max_days": 13,
-      "first_listed_at": "2024-01-22T00:00:00Z",
-      "first_listed_utc": 1705881600.0
+      "first_listed_at": "2026-11-03T00:00:00Z",
+      "first_listed_utc": 1793664000.0
     }
   ],
-  "total_results": 29500,
+  "total_results": 30615,
   "page": 1,
   "query": "usb c charger"
 }

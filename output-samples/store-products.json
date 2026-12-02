@@ -2,14 +2,14 @@
   "store_id": "1101213261",
   "products": [
     {
-      "product_id": "1005010724501614",
+      "product_id": "3256810538186862",
       "title": "Baseus 45W Mini Power Bank 10000mAh Built-In USB-C Cable Pocket-Sized Smaller Fast Charge Portable For iPhone 18 17 Samsung S26",
-      "url": "https://www.aliexpress.com/item/3256810538186862.html?pdp_npi=4%40dis%21USD%21US%20%2489.99%21US%20%2433.40%21%21%2189.99%2133.40%21%4021613b2717961585866312962e0f23%2112000053348897788%21sh%21US%210%21X",
+      "url": "https://www.aliexpress.com/item/3256810538186862.html?pdp_npi=4%40dis%21USD%21US%20%2489.99%21US%20%2433.40%21%21%2189.99%2133.40%21%400b0fe32e17961700732156449e0df8%2112000053348897788%21sh%21US%210%21X",
       "price": 33.4,
       "currency": "USD",
       "original_price": 89.99,
       "rating": 4.9,
-      "review_count": 4464,
+      "review_count": 4466,
       "sold_count": 49604,
       "image": "https://ae-pic-a1.aliexpress-media.com/kf/S3f2f7fdbbb044527a7a69ad9d1ee73abv.jpg_350x350.jpg",
       "original": {
@@ -142,7 +142,7 @@
           "starHeight": 30,
           "starRating": 4.9
         },
-        "feedbacks": 4464,
+        "feedbacks": 4466,
         "formatedPiecePriceStr": "US $89.99",
         "formatedPromotionPiecePriceStr": "US $33.40",
         "id": 1005010724501614,
@@ -157,7 +157,7 @@
           }
         },
         "orders": 49604,
-        "pcDetailUrl": "//www.aliexpress.com/item/3256810538186862.html?pdp_npi=4%40dis%21USD%21US%20%2489.99%21US%20%2433.40%21%21%2189.99%2133.40%21%4021613b2717961585866312962e0f23%2112000053348897788%21sh%21US%210%21X",
+        "pcDetailUrl": "//www.aliexpress.com/item/3256810538186862.html?pdp_npi=4%40dis%21USD%21US%20%2489.99%21US%20%2433.40%21%21%2189.99%2133.40%21%400b0fe32e17961700732156449e0df8%2112000053348897788%21sh%21US%210%21X",
         "piecePriceMoney": {
           "amount": 89.99,
           "cent": 8999,
@@ -219,9 +219,9 @@
           "isDsaRiskItem": false,
           "riskType": null,
           "category_id_path": "202192403,100001205,200002222",
-          "umpCostTime": "43",
+          "umpCostTime": "44",
           "pdpNpiTag": "[\"-2000\"]",
-          "spDebugQuery": "https://tppwork.taobao.com/us44pre/recommend?appid=10001&traceid=21613b2717961585866312962e0f23&ucountry=UK&ship_searcher_idx=-US&osf=shop_general_search_buyer&advsort=ADVTAOBAO&_prohibited_selling_country_list=US%2CUK&is_stress_test=0&dl=l&free_ship_summary_idx=-US&uuid=a425397b-7d8d-4853-89af-b6ad7f92d68a&currency_code=USD&saas_region=aeg&scene=productGroup&hs_exp=bucket_id%3A5492%3Bmagneto_ab_no%3A486685%3Bfrontend_layer%3A5560%3Bqp_ab_no%3A5583%3Bsp_ab_no%3A5588%3Bp4p_ab_no%3A5613%3Bitem_diff_display_APP%3A5620&store_search_algo_pv_id=a425397b-7d8d-4853-89af-b6ad7f92d68a&storesort=1&offertype=ae-shop-buyer-s033097063196.de198&discnt_et=1796158586%2C1795064400&src=b2c-shop-33.97.63.196&terminal=pc&traffic_channel=main&traffic_source=shop_main&n=24&outfmt=json&site=glo&s=0&callSource=global-shop-center-s&pgnum=48&ali_id=228486479&accessKey=Mz6Fbm&rankerid=0040&ship_to=US&call_source=shop",
+          "spDebugQuery": "https://tppwork.taobao.com/us44pre/recommend?appid=10001&traceid=0b0fe32e17961700732156449e0df8&ucountry=UK&ship_searcher_idx=-US&osf=shop_general_search_buyer&advsort=ADVTAOBAO&_prohibited_selling_country_list=US%2CUK&is_stress_test=0&dl=l&free_ship_summary_idx=-US&uuid=eda11099-d73c-4948-8ad9-7ba423a6af3f&currency_code=USD&saas_region=aeg&scene=productGroup&hs_exp=bucket_id%3A438910%3Bmagneto_ab_no%3A486685%3Bfrontend_layer%3A5566%3Bqp_ab_no%3A5581%3Bsp_ab_no%3A5587%3Bp4p_ab_no%3A5612%3Bitem_diff_display_APP%3A5618&store_search_algo_pv_id=eda11099-d73c-4948-8ad9-7ba423a6af3f&storesort=1&offertype=ae-shop-buyer-s011015233157.de46&discnt_et=1796170073%2C1795064400&src=b2c-shop-11.15.233.157&terminal=pc&traffic_channel=main&traffic_source=shop_main&n=24&outfmt=json&site=glo&s=0&callSource=global-shop-center-s&pgnum=48&ali_id=228486479&accessKey=Mz6Fbm&rankerid=0040&ship_to=US&call_source=shop",
           "DISCOUNTED_PRICE_GAB_CODE": "DISCOUNTED_PRICE_ATMS_DEFAULT",
           "super_deal_product": false
         },
@@ -242,7 +242,7 @@
         "tagResultIds": [],
         "trace": {
           "utLogMap": {
-            "traceid": "21613b2717961585866312962e0f23",
+            "traceid": "0b0fe32e17961700732156449e0df8",
             "x_object_type": "item",
             "is_detail_next": 1,
             "pageSize": 24,
@@ -250,10 +250,10 @@
             "sort_by": "default_default",
             "mixrank_success": false,
             "countryId": "US",
-            "algo_exp_id": "a425397b-7d8d-4853-89af-b6ad7f92d68a-0",
+            "algo_exp_id": "eda11099-d73c-4948-8ad9-7ba423a6af3f-0",
             "scene": "search",
-            "tpp_buckets": "687#2158#5492#225_687#2172#486685#158_687#2163#5560#206_687#2164#5583#845_687#2165#5588#633_687#2166#5613#923_687#2167#5620#530",
-            "pvid": "a425397b-7d8d-4853-89af-b6ad7f92d68a",
+            "tpp_buckets": "687#2158#438910#446_687#2172#486685#155_687#2163#5566#803_687#2164#5581#674_687#2165#5587#279_687#2166#5612#251_687#2167#5618#311",
+            "pvid": "eda11099-d73c-4948-8ad9-7ba423a6af3f",
             "hitDocs": 159,
             "listno": 0,
             "star_rating": 4.9,
@@ -261,7 +261,7 @@
             "currency": "USD",
             "pagePos": 0,
             "prod": 1005010724501614,
-            "algo_pvid": "a425397b-7d8d-4853-89af-b6ad7f92d68a",
+            "algo_pvid": "eda11099-d73c-4948-8ad9-7ba423a6af3f",
             "hit_19_forbidden": false,
             "query": "",
             "bizScene": "shop_general_search_buyer",
@@ -279,9 +279,9 @@
       }
     },
     {
-      "product_id": "1005009644345193",
+      "product_id": "3256809458030441",
       "title": "Baseus 45W 20000mAh Power Bank 10000mAh Built-In Retractable USB-C & Lightning Cable for iPhone 17 16 15 Samsung S25 Xiaomi Poco",
-      "url": "https://www.aliexpress.com/item/3256809458030441.html?pdp_npi=4%40dis%21USD%21US%20%2483.32%21US%20%2425.33%21%21%2183.32%2125.33%21%4021613b2717961585866312962e0f23%2112000049754800180%21sh%21US%210%21X",
+      "url": "https://www.aliexpress.com/item/3256809458030441.html?pdp_npi=4%40dis%21USD%21US%20%2483.32%21US%20%2425.33%21%21%2183.32%2125.33%21%400b0fe32e17961700732156449e0df8%2112000049754800180%21sh%21US%210%21X",
       "price": 25.33,
       "currency": "USD",
       "original_price": 83.32,
@@ -451,7 +451,7 @@
           }
         },
         "orders": 4854,
-        "pcDetailUrl": "//www.aliexpress.com/item/3256809458030441.html?pdp_npi=4%40dis%21USD%21US%20%2483.32%21US%20%2425.33%21%21%2183.32%2125.33%21%4021613b2717961585866312962e0f23%2112000049754800180%21sh%21US%210%21X",
+        "pcDetailUrl": "//www.aliexpress.com/item/3256809458030441.html?pdp_npi=4%40dis%21USD%21US%20%2483.32%21US%20%2425.33%21%21%2183.32%2125.33%21%400b0fe32e17961700732156449e0df8%2112000049754800180%21sh%21US%210%21X",
         "piecePriceMoney": {
           "amount": 83.32,
           "cent": 8332,
@@ -512,7 +512,7 @@
           "isDsaRiskItem": false,
           "riskType": null,
           "category_id_path": "202192403,100001205,200002222",
-          "umpCostTime": "43",
+          "umpCostTime": "44",
           "pdpNpiTag": "[\"-2000\"]",
           "DISCOUNTED_PRICE_GAB_CODE": "DISCOUNTED_PRICE_ATMS_DEFAULT",
           "super_deal_product": false
@@ -534,7 +534,7 @@
         "tagResultIds": [],
         "trace": {
           "utLogMap": {
-            "traceid": "21613b2717961585866312962e0f23",
+            "traceid": "0b0fe32e17961700732156449e0df8",
             "x_object_type": "item",
             "is_detail_next": 1,
             "pageSize": 24,
@@ -542,10 +542,10 @@
             "sort_by": "default_default",
             "mixrank_success": false,
             "countryId": "US",
-            "algo_exp_id": "a425397b-7d8d-4853-89af-b6ad7f92d68a-1",
+            "algo_exp_id": "eda11099-d73c-4948-8ad9-7ba423a6af3f-1",
             "scene": "search",
-            "tpp_buckets": "687#2158#5492#225_687#2172#486685#158_687#2163#5560#206_687#2164#5583#845_687#2165#5588#633_687#2166#5613#923_687#2167#5620#530",
-            "pvid": "a425397b-7d8d-4853-89af-b6ad7f92d68a",
+            "tpp_buckets": "687#2158#438910#446_687#2172#486685#155_687#2163#5566#803_687#2164#5581#674_687#2165#5587#279_687#2166#5612#251_687#2167#5618#311",
+            "pvid": "eda11099-d73c-4948-8ad9-7ba423a6af3f",
             "hitDocs": 159,
             "listno": 1,
             "star_rating": 4.7,
@@ -553,7 +553,7 @@
             "currency": "USD",
             "pagePos": 1,
             "prod": 1005009644345193,
-            "algo_pvid": "a425397b-7d8d-4853-89af-b6ad7f92d68a",
+            "algo_pvid": "eda11099-d73c-4948-8ad9-7ba423a6af3f",
             "hit_19_forbidden": false,
             "query": "",
             "bizScene": "shop_general_search_buyer",
@@ -571,9 +571,9 @@
       }
     },
     {
-      "product_id": "1005011546364090",
+      "product_id": "3256811360049338",
       "title": "Baseus Qi2.2 25W Power Bank 10000mAh Magnetic Wireless Charging PD 45W USB-C Power Bank For iPhone 17 16 Pro Max Samsung S25",
-      "url": "https://www.aliexpress.com/item/3256811360049338.html?pdp_npi=4%40dis%21USD%21US%20%24126.65%21US%20%2443.66%21%21%21126.65%2143.66%21%4021613b2717961585866312962e0f23%2112000056090735804%21sh%21US%210%21X",
+      "url": "https://www.aliexpress.com/item/3256811360049338.html?pdp_npi=4%40dis%21USD%21US%20%24126.65%21US%20%2443.66%21%21%21126.65%2143.66%21%400b0fe32e17961700732156449e0df8%2112000056090735804%21sh%21US%210%21X",
       "price": 43.66,
       "currency": "USD",
       "original_price": 126.65,
@@ -743,7 +743,7 @@
           }
         },
         "orders": 3106,
-        "pcDetailUrl": "//www.aliexpress.com/item/3256811360049338.html?pdp_npi=4%40dis%21USD%21US%20%24126.65%21US%20%2443.66%21%21%21126.65%2143.66%21%4021613b2717961585866312962e0f23%2112000056090735804%21sh%21US%210%21X",
+        "pcDetailUrl": "//www.aliexpress.com/item/3256811360049338.html?pdp_npi=4%40dis%21USD%21US%20%24126.65%21US%20%2443.66%21%21%21126.65%2143.66%21%400b0fe32e17961700732156449e0df8%2112000056090735804%21sh%21US%210%21X",
         "piecePriceMoney": {
           "amount": 126.65,
           "cent": 12665,
@@ -804,7 +804,7 @@
           "isDsaRiskItem": false,
           "riskType": null,
           "category_id_path": "202192403,100001205,200002222",
-          "umpCostTime": "43",
+          "umpCostTime": "44",
           "pdpNpiTag": "[\"-2000\"]",
           "DISCOUNTED_PRICE_GAB_CODE": "DISCOUNTED_PRICE_ATMS_DEFAULT",
           "super_deal_product": false
@@ -826,7 +826,7 @@
         "tagResultIds": [],
         "trace": {
           "utLogMap": {
-            "traceid": "21613b2717961585866312962e0f23",
+            "traceid": "0b0fe32e17961700732156449e0df8",
             "x_object_type": "item",
             "is_detail_next": 1,
             "pageSize": 24,
@@ -834,10 +834,10 @@
             "sort_by": "default_default",
             "mixrank_success": false,
             "countryId": "US",
-            "algo_exp_id": "a425397b-7d8d-4853-89af-b6ad7f92d68a-2",
+            "algo_exp_id": "eda11099-d73c-4948-8ad9-7ba423a6af3f-2",
             "scene": "search",
-            "tpp_buckets": "687#2158#5492#225_687#2172#486685#158_687#2163#5560#206_687#2164#5583#845_687#2165#5588#633_687#2166#5613#923_687#2167#5620#530",
-            "pvid": "a425397b-7d8d-4853-89af-b6ad7f92d68a",
+            "tpp_buckets": "687#2158#438910#446_687#2172#486685#155_687#2163#5566#803_687#2164#5581#674_687#2165#5587#279_687#2166#5612#251_687#2167#5618#311",
+            "pvid": "eda11099-d73c-4948-8ad9-7ba423a6af3f",
             "hitDocs": 159,
             "listno": 2,
             "star_rating": 4.8,
@@ -845,7 +845,7 @@
             "currency": "USD",
             "pagePos": 2,
             "prod": 1005011546364090,
-            "algo_pvid": "a425397b-7d8d-4853-89af-b6ad7f92d68a",
+            "algo_pvid": "eda11099-d73c-4948-8ad9-7ba423a6af3f",
             "hit_19_forbidden": false,
             "query": "",
             "bizScene": "shop_general_search_buyer",
@@ -863,14 +863,14 @@
       }
     },
     {
-      "product_id": "1005012273189386",
+      "product_id": "3256812086874634",
       "title": "Baseus 45W Power Bank 10000mAh 20000mAh Built-In Dual USB-C Cable Fast Charging for iPhone 17 16 Pro Max Samsung S25 Xiaomi Poco",
-      "url": "https://www.aliexpress.com/item/3256812086874634.html?pdp_npi=4%40dis%21USD%21US%20%2471.41%21US%20%2433.42%21%21%2171.41%2133.42%21%4021613b2717961585866312962e0f23%2112000058714639461%21sh%21US%210%21X",
+      "url": "https://www.aliexpress.com/item/3256812086874634.html?pdp_npi=4%40dis%21USD%21US%20%2471.41%21US%20%2433.42%21%21%2171.41%2133.42%21%400b0fe32e17961700732156449e0df8%2112000058714639461%21sh%21US%210%21X",
       "price": 33.42,
       "currency": "USD",
       "original_price": 71.41,
       "rating": 5,
-      "review_count": 236,
+      "review_count": 239,
       "sold_count": 1772,
       "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sa9ef3a90ddf14aefb1575b9a0a03de5b3.jpg_350x350.jpg",
       "original": {
@@ -1012,7 +1012,7 @@
           }
         ],
         "averageStar": 5,
-        "averageStarRate": 99.1,
+        "averageStarRate": 99.2,
         "bigSaleProduct": false,
         "evaluateInfo": {
           "starWidth": 33,
@@ -1020,7 +1020,7 @@
           "starHeight": 30,
           "starRating": 5
         },
-        "feedbacks": 236,
+        "feedbacks": 239,
         "formatedPiecePriceStr": "US $71.41",
         "formatedPromotionPiecePriceStr": "US $33.42",
         "id": 1005012273189386,
@@ -1035,7 +1035,7 @@
           }
         },
         "orders": 1772,
-        "pcDetailUrl": "//www.aliexpress.com/item/3256812086874634.html?pdp_npi=4%40dis%21USD%21US%20%2471.41%21US%20%2433.42%21%21%2171.41%2133.42%21%4021613b2717961585866312962e0f23%2112000058714639461%21sh%21US%210%21X",
+        "pcDetailUrl": "//www.aliexpress.com/item/3256812086874634.html?pdp_npi=4%40dis%21USD%21US%20%2471.41%21US%20%2433.42%21%21%2171.41%2133.42%21%400b0fe32e17961700732156449e0df8%2112000058714639461%21sh%21US%210%21X",
         "piecePriceMoney": {
           "amount": 71.41,
           "cent": 7141,
@@ -1096,7 +1096,7 @@
           "isDsaRiskItem": false,
           "riskType": null,
           "category_id_path": "202192403,100001205,200002222",
-          "umpCostTime": "43",
+          "umpCostTime": "44",
           "pdpNpiTag": "[\"-2000\"]",
           "DISCOUNTED_PRICE_GAB_CODE": "DISCOUNTED_PRICE_ATMS_DEFAULT",
           "super_deal_product": false
@@ -1118,7 +1118,7 @@
         "tagResultIds": [],
         "trace": {
           "utLogMap": {
-            "traceid": "21613b2717961585866312962e0f23",
+            "traceid": "0b0fe32e17961700732156449e0df8",
             "x_object_type": "item",
             "is_detail_next": 1,
             "pageSize": 24,
@@ -1126,10 +1126,10 @@
             "sort_by": "default_default",
             "mixrank_success": false,
             "countryId": "US",
-            "algo_exp_id": "a425397b-7d8d-4853-89af-b6ad7f92d68a-3",
+            "algo_exp_id": "eda11099-d73c-4948-8ad9-7ba423a6af3f-3",
             "scene": "search",
-            "tpp_buckets": "687#2158#5492#225_687#2172#486685#158_687#2163#5560#206_687#2164#5583#845_687#2165#5588#633_687#2166#5613#923_687#2167#5620#530",
-            "pvid": "a425397b-7d8d-4853-89af-b6ad7f92d68a",
+            "tpp_buckets": "687#2158#438910#446_687#2172#486685#155_687#2163#5566#803_687#2164#5581#674_687#2165#5587#279_687#2166#5612#251_687#2167#5618#311",
+            "pvid": "eda11099-d73c-4948-8ad9-7ba423a6af3f",
             "hitDocs": 159,
             "listno": 3,
             "star_rating": 5,
@@ -1137,7 +1137,7 @@
             "currency": "USD",
             "pagePos": 3,
             "prod": 1005012273189386,
-            "algo_pvid": "a425397b-7d8d-4853-89af-b6ad7f92d68a",
+            "algo_pvid": "eda11099-d73c-4948-8ad9-7ba423a6af3f",
             "hit_19_forbidden": false,
             "query": "",
             "bizScene": "shop_general_search_buyer",
@@ -1155,9 +1155,9 @@
       }
     },
     {
-      "product_id": "1005008708384313",
+      "product_id": "3256808522069561",
       "title": "Baseus 5000mAh Magnetic Power Bank 15W Wireless 20W Wired Charging Thin Card-Sized Slim Portable Powerbank for iPhone 17 Samsung",
-      "url": "https://www.aliexpress.com/item/3256808522069561.html?pdp_npi=4%40dis%21USD%21US%20%2466.65%21US%20%2424.33%21%21%2166.65%2124.33%21%4021613b2717961585866312962e0f23%2112000047148802143%21sh%21US%210%21X",
+      "url": "https://www.aliexpress.com/item/3256808522069561.html?pdp_npi=4%40dis%21USD%21US%20%2466.65%21US%20%2424.33%21%21%2166.65%2124.33%21%400b0fe32e17961700732156449e0df8%2112000047148802143%21sh%21US%210%21X",
       "price": 24.33,
       "currency": "USD",
       "original_price": 66.65,
@@ -1310,7 +1310,7 @@
           }
         },
         "orders": 20411,
-        "pcDetailUrl": "//www.aliexpress.com/item/3256808522069561.html?pdp_npi=4%40dis%21USD%21US%20%2466.65%21US%20%2424.33%21%21%2166.65%2124.33%21%4021613b2717961585866312962e0f23%2112000047148802143%21sh%21US%210%21X",
+        "pcDetailUrl": "//www.aliexpress.com/item/3256808522069561.html?pdp_npi=4%40dis%21USD%21US%20%2466.65%21US%20%2424.33%21%21%2166.65%2124.33%21%400b0fe32e17961700732156449e0df8%2112000047148802143%21sh%21US%210%21X",
         "piecePriceMoney": {
           "amount": 66.65,
           "cent": 6665,
@@ -1371,7 +1371,7 @@
           "isDsaRiskItem": false,
           "riskType": null,
           "category_id_path": "202192403,100001205,200002222",
-          "umpCostTime": "43",
+          "umpCostTime": "44",
           "pdpNpiTag": "[\"-2000\"]",
           "DISCOUNTED_PRICE_GAB_CODE": "DISCOUNTED_PRICE_ATMS_DEFAULT",
           "super_deal_product": false
@@ -1393,7 +1393,7 @@
         "tagResultIds": [],
         "trace": {
           "utLogMap": {
-            "traceid": "21613b2717961585866312962e0f23",
+            "traceid": "0b0fe32e17961700732156449e0df8",
             "x_object_type": "item",
             "is_detail_next": 1,
             "pageSize": 24,
@@ -1401,10 +1401,10 @@
             "sort_by": "default_default",
             "mixrank_success": false,
             "countryId": "US",
-            "algo_exp_id": "a425397b-7d8d-4853-89af-b6ad7f92d68a-4",
+            "algo_exp_id": "eda11099-d73c-4948-8ad9-7ba423a6af3f-4",
             "scene": "search",
-            "tpp_buckets": "687#2158#5492#225_687#2172#486685#158_687#2163#5560#206_687#2164#5583#845_687#2165#5588#633_687#2166#5613#923_687#2167#5620#530",
-            "pvid": "a425397b-7d8d-4853-89af-b6ad7f92d68a",
+            "tpp_buckets": "687#2158#438910#446_687#2172#486685#155_687#2163#5566#803_687#2164#5581#674_687#2165#5587#279_687#2166#5612#251_687#2167#5618#311",
+            "pvid": "eda11099-d73c-4948-8ad9-7ba423a6af3f",
             "hitDocs": 159,
             "listno": 4,
             "star_rating": 4.4,
@@ -1412,7 +1412,7 @@
             "currency": "USD",
             "pagePos": 4,
             "prod": 1005008708384313,
-            "algo_pvid": "a425397b-7d8d-4853-89af-b6ad7f92d68a",
+            "algo_pvid": "eda11099-d73c-4948-8ad9-7ba423a6af3f",
             "hit_19_forbidden": false,
             "query": "",
             "bizScene": "shop_general_search_buyer",
@@ -1430,14 +1430,14 @@
       }
     },
     {
-      "product_id": "1005013126249868",
+      "product_id": "3256812939935116",
       "title": "Baseus Tempered Glass For iPhone 18 17 Pro Max Screen Protector Full-View 0.3mm Clear Edge Bezel-Less Glass For iPhone 18 Pro",
-      "url": "https://www.aliexpress.com/item/3256812939935116.html?pdp_npi=4%40dis%21USD%21US%20%248.21%21US%20%241.09%21%21%218.21%211.09%21%4021613b2717961585866312962e0f23%2112000060357876404%21sh%21US%210%21X",
+      "url": "https://www.aliexpress.com/item/3256812939935116.html?pdp_npi=4%40dis%21USD%21US%20%248.21%21US%20%241.09%21%21%218.21%211.09%21%400b0fe32e17961700732156449e0df8%2112000060357876404%21sh%21US%210%21X",
       "price": 1.09,
       "currency": "USD",
       "original_price": 8.21,
       "rating": 4.8,
-      "review_count": 192,
+      "review_count": 194,
       "sold_count": 2354,
       "image": "https://ae-pic-a1.aliexpress-media.com/kf/See2172eabb03425b8e935cc819b13f6e5.jpg_350x350.jpg",
       "original": {
@@ -1558,7 +1558,7 @@
           }
         ],
         "averageStar": 4.8,
-        "averageStarRate": 96.5,
+        "averageStarRate": 96.6,
         "bigSaleProduct": false,
         "evaluateInfo": {
           "starWidth": 33,
@@ -1566,7 +1566,7 @@
           "starHeight": 30,
           "starRating": 4.8
         },
-        "feedbacks": 192,
+        "feedbacks": 194,
         "formatedPiecePriceStr": "US $8.21",
         "formatedPromotionPiecePriceStr": "US $1.09",
         "id": 1005013126249868,
@@ -1581,7 +1581,7 @@
           }
         },
         "orders": 2354,
-        "pcDetailUrl": "//www.aliexpress.com/item/3256812939935116.html?pdp_npi=4%40dis%21USD%21US%20%248.21%21US%20%241.09%21%21%218.21%211.09%21%4021613b2717961585866312962e0f23%2112000060357876404%21sh%21US%210%21X",
+        "pcDetailUrl": "//www.aliexpress.com/item/3256812939935116.html?pdp_npi=4%40dis%21USD%21US%20%248.21%21US%20%241.09%21%21%218.21%211.09%21%400b0fe32e17961700732156449e0df8%2112000060357876404%21sh%21US%210%21X",
         "piecePriceMoney": {
           "amount": 8.21,
           "cent": 821,
@@ -1642,7 +1642,7 @@
           "isDsaRiskItem": false,
           "riskType": null,
           "category_id_path": "202192403,202242202,200002107",
-          "umpCostTime": "43",
+          "umpCostTime": "44",
           "pdpNpiTag": "[\"-2000\"]",
           "DISCOUNTED_PRICE_GAB_CODE": "DISCOUNTED_PRICE_ATMS_DEFAULT",
           "super_deal_product": false
@@ -1663,7 +1663,7 @@
         "tagResultIds": [],
         "trace": {
           "utLogMap": {
-            "traceid": "21613b2717961585866312962e0f23",
+            "traceid": "0b0fe32e17961700732156449e0df8",
             "x_object_type": "item",
             "is_detail_next": 1,
             "pageSize": 24,
@@ -1671,10 +1671,10 @@
             "sort_by": "default_default",
             "mixrank_success": false,
             "countryId": "US",
-            "algo_exp_id": "a425397b-7d8d-4853-89af-b6ad7f92d68a-5",
+            "algo_exp_id": "eda11099-d73c-4948-8ad9-7ba423a6af3f-5",
             "scene": "search",
-            "tpp_buckets": "687#2158#5492#225_687#2172#486685#158_687#2163#5560#206_687#2164#5583#845_687#2165#5588#633_687#2166#5613#923_687#2167#5620#530",
-            "pvid": "a425397b-7d8d-4853-89af-b6ad7f92d68a",
+            "tpp_buckets": "687#2158#438910#446_687#2172#486685#155_687#2163#5566#803_687#2164#5581#674_687#2165#5587#279_687#2166#5612#251_687#2167#5618#311",
+            "pvid": "eda11099-d73c-4948-8ad9-7ba423a6af3f",
             "hitDocs": 159,
             "listno": 5,
             "star_rating": 4.8,
@@ -1682,7 +1682,7 @@
             "currency": "USD",
             "pagePos": 5,
             "prod": 1005013126249868,
-            "algo_pvid": "a425397b-7d8d-4853-89af-b6ad7f92d68a",
+            "algo_pvid": "eda11099-d73c-4948-8ad9-7ba423a6af3f",
             "hit_19_forbidden": false,
             "query": "",
             "bizScene": "shop_general_search_buyer",
@@ -1700,9 +1700,9 @@
       }
     },
     {
-      "product_id": "1005009046217980",
+      "product_id": "3256808859903228",
       "title": "Baseus MVP3 Elbowed 100W USB C Cable For iPhone 16 15 Pro Max LED Light Type C Cable for Macbook Pro Xiaomi Samsung",
-      "url": "https://www.aliexpress.com/item/3256808859903228.html?pdp_npi=4%40dis%21USD%21US%20%247.62%21US%20%241.09%21%21%217.62%211.09%21%4021613b2717961585866312962e0f23%2112000047822648258%21sh%21US%210%21X",
+      "url": "https://www.aliexpress.com/item/3256808859903228.html?pdp_npi=4%40dis%21USD%21US%20%247.62%21US%20%241.09%21%21%217.62%211.09%21%400b0fe32e17961700732156449e0df8%2112000047822648258%21sh%21US%210%21X",
       "price": 1.09,
       "currency": "USD",
       "original_price": 7.62,
@@ -1851,7 +1851,7 @@
           }
         },
         "orders": 4979,
-        "pcDetailUrl": "//www.aliexpress.com/item/3256808859903228.html?pdp_npi=4%40dis%21USD%21US%20%247.62%21US%20%241.09%21%21%217.62%211.09%21%4021613b2717961585866312962e0f23%2112000047822648258%21sh%21US%210%21X",
+        "pcDetailUrl": "//www.aliexpress.com/item/3256808859903228.html?pdp_npi=4%40dis%21USD%21US%20%247.62%21US%20%241.09%21%21%217.62%211.09%21%400b0fe32e17961700732156449e0df8%2112000047822648258%21sh%21US%210%21X",
         "piecePriceMoney": {
           "amount": 7.62,
           "cent": 762,
@@ -1912,7 +1912,7 @@
           "isDsaRiskItem": false,
           "riskType": null,
           "category_id_path": "202192403,100001205,440504",
-          "umpCostTime": "43",
+          "umpCostTime": "44",
           "pdpNpiTag": "[\"-2000\"]",
           "DISCOUNTED_PRICE_GAB_CODE": "DISCOUNTED_PRICE_ATMS_DEFAULT",
           "super_deal_product": false
@@ -1934,7 +1934,7 @@
         "tagResultIds": [],
         "trace": {
           "utLogMap": {
-            "traceid": "21613b2717961585866312962e0f23",
+            "traceid": "0b0fe32e17961700732156449e0df8",
             "x_object_type": "item",
             "is_detail_next": 1,
             "pageSize": 24,
@@ -1942,10 +1942,10 @@
             "sort_by": "default_default",
             "mixrank_success": false,
             "countryId": "US",
-            "algo_exp_id": "a425397b-7d8d-4853-89af-b6ad7f92d68a-6",
+            "algo_exp_id": "eda11099-d73c-4948-8ad9-7ba423a6af3f-6",
             "scene": "search",
-            "tpp_buckets": "687#2158#5492#225_687#2172#486685#158_687#2163#5560#206_687#2164#5583#845_687#2165#5588#633_687#2166#5613#923_687#2167#5620#530",
-            "pvid": "a425397b-7d8d-4853-89af-b6ad7f92d68a",
+            "tpp_buckets": "687#2158#438910#446_687#2172#486685#155_687#2163#5566#803_687#2164#5581#674_687#2165#5587#279_687#2166#5612#251_687#2167#5618#311",
+            "pvid": "eda11099-d73c-4948-8ad9-7ba423a6af3f",
             "hitDocs": 159,
             "listno": 6,
             "star_rating": 4.9,
@@ -1953,7 +1953,7 @@
             "currency": "USD",
             "pagePos": 6,
             "prod": 1005009046217980,
-            "algo_pvid": "a425397b-7d8d-4853-89af-b6ad7f92d68a",
+            "algo_pvid": "eda11099-d73c-4948-8ad9-7ba423a6af3f",
             "hit_19_forbidden": false,
             "query": "",
             "bizScene": "shop_general_search_buyer",
@@ -1971,9 +1971,9 @@
       }
     },
     {
-      "product_id": "1005013034946835",
+      "product_id": "3256812848632083",
       "title": "Baseus Qi2 15W Magnetic Power Bank for iPhone Duo 5000mAh, 25W Wired USB-C Charging 7.9mm Thin Slim PicoGo Air AM72 Power Bank",
-      "url": "https://www.aliexpress.com/item/3256812848632083.html?pdp_npi=4%40dis%21USD%21US%20%24116.65%21US%20%2461.99%21%21%21116.65%2161.99%21%4021613b2717961585866312962e0f23%2112000061112901600%21sh%21US%210%21X",
+      "url": "https://www.aliexpress.com/item/3256812848632083.html?pdp_npi=4%40dis%21USD%21US%20%24116.65%21US%20%2461.99%21%21%21116.65%2161.99%21%400b0fe32e17961700732156449e0df8%2112000061112901600%21sh%21US%210%21X",
       "price": 61.99,
       "currency": "USD",
       "original_price": 116.65,
@@ -2143,7 +2143,7 @@
           }
         },
         "orders": 668,
-        "pcDetailUrl": "//www.aliexpress.com/item/3256812848632083.html?pdp_npi=4%40dis%21USD%21US%20%24116.65%21US%20%2461.99%21%21%21116.65%2161.99%21%4021613b2717961585866312962e0f23%2112000061112901600%21sh%21US%210%21X",
+        "pcDetailUrl": "//www.aliexpress.com/item/3256812848632083.html?pdp_npi=4%40dis%21USD%21US%20%24116.65%21US%20%2461.99%21%21%21116.65%2161.99%21%400b0fe32e17961700732156449e0df8%2112000061112901600%21sh%21US%210%21X",
         "piecePriceMoney": {
           "amount": 116.65,
           "cent": 11665,
@@ -2204,7 +2204,7 @@
           "isDsaRiskItem": false,
           "riskType": null,
           "category_id_path": "202192403,100001205,200002222",
-          "umpCostTime": "43",
+          "umpCostTime": "44",
           "pdpNpiTag": "[\"-2000\"]",
           "DISCOUNTED_PRICE_GAB_CODE": "DISCOUNTED_PRICE_ATMS_DEFAULT",
           "super_deal_product": false
@@ -2226,7 +2226,7 @@
         "tagResultIds": [],
         "trace": {
           "utLogMap": {
-            "traceid": "21613b2717961585866312962e0f23",
+            "traceid": "0b0fe32e17961700732156449e0df8",
             "x_object_type": "item",
             "is_detail_next": 1,
             "pageSize": 24,
@@ -2234,10 +2234,10 @@
             "sort_by": "default_default",
             "mixrank_success": false,
             "countryId": "US",
-            "algo_exp_id": "a425397b-7d8d-4853-89af-b6ad7f92d68a-7",
+            "algo_exp_id": "eda11099-d73c-4948-8ad9-7ba423a6af3f-7",
             "scene": "search",
-            "tpp_buckets": "687#2158#5492#225_687#2172#486685#158_687#2163#5560#206_687#2164#5583#845_687#2165#5588#633_687#2166#5613#923_687#2167#5620#530",
-            "pvid": "a425397b-7d8d-4853-89af-b6ad7f92d68a",
+            "tpp_buckets": "687#2158#438910#446_687#2172#486685#155_687#2163#5566#803_687#2164#5581#674_687#2165#5587#279_687#2166#5612#251_687#2167#5618#311",
+            "pvid": "eda11099-d73c-4948-8ad9-7ba423a6af3f",
             "hitDocs": 159,
             "listno": 7,
             "star_rating": 4.8,
@@ -2245,7 +2245,7 @@
             "currency": "USD",
             "pagePos": 7,
             "prod": 1005013034946835,
-            "algo_pvid": "a425397b-7d8d-4853-89af-b6ad7f92d68a",
+            "algo_pvid": "eda11099-d73c-4948-8ad9-7ba423a6af3f",
             "hit_19_forbidden": false,
             "query": "",
             "bizScene": "shop_general_search_buyer",
@@ -2263,9 +2263,9 @@
       }
     },
     {
-      "product_id": "1005010302901724",
+      "product_id": "3256810116586972",
       "title": "【NEW】Baseus 6-IN-1 GaN Phone Charger Universal Travel Adapter 45W/70W Retractable Cable 2AC Socket EU/UK/US Plug USB Charger",
-      "url": "https://www.aliexpress.com/item/3256810116586972.html?pdp_npi=4%40dis%21USD%21US%20%2471.38%21US%20%2428.69%21%21%2171.38%2128.69%21%4021613b2717961585866312962e0f23%2112000051862779901%21sh%21US%210%21X",
+      "url": "https://www.aliexpress.com/item/3256810116586972.html?pdp_npi=4%40dis%21USD%21US%20%2471.38%21US%20%2428.69%21%21%2171.38%2128.69%21%400b0fe32e17961700732156449e0df8%2112000051862779901%21sh%21US%210%21X",
       "price": 28.69,
       "currency": "USD",
       "original_price": 71.38,
@@ -2435,7 +2435,7 @@
           }
         },
         "orders": 2510,
-        "pcDetailUrl": "//www.aliexpress.com/item/3256810116586972.html?pdp_npi=4%40dis%21USD%21US%20%2471.38%21US%20%2428.69%21%21%2171.38%2128.69%21%4021613b2717961585866312962e0f23%2112000051862779901%21sh%21US%210%21X",
+        "pcDetailUrl": "//www.aliexpress.com/item/3256810116586972.html?pdp_npi=4%40dis%21USD%21US%20%2471.38%21US%20%2428.69%21%21%2171.38%2128.69%21%400b0fe32e17961700732156449e0df8%2112000051862779901%21sh%21US%210%21X",
         "piecePriceMoney": {
           "amount": 71.38,
           "cent": 7138,
@@ -2496,7 +2496,7 @@
           "isDsaRiskItem": false,
           "riskType": null,
           "category_id_path": "202192403,100001205,410204",
-          "umpCostTime": "43",
+          "umpCostTime": "44",
           "pdpNpiTag": "[\"-2000\"]",
           "DISCOUNTED_PRICE_GAB_CODE": "DISCOUNTED_PRICE_ATMS_DEFAULT",
           "super_deal_product": false
@@ -2518,7 +2518,7 @@
         "tagResultIds": [],
         "trace": {
           "utLogMap": {
-            "traceid": "21613b2717961585866312962e0f23",
+            "traceid": "0b0fe32e17961700732156449e0df8",
             "x_object_type": "item",
             "is_detail_next": 1,
             "pageSize": 24,
@@ -2526,10 +2526,10 @@
             "sort_by": "default_default",
             "mixrank_success": false,
             "countryId": "US",
-            "algo_exp_id": "a425397b-7d8d-4853-89af-b6ad7f92d68a-8",
+            "algo_exp_id": "eda11099-d73c-4948-8ad9-7ba423a6af3f-8",
             "scene": "search",
-            "tpp_buckets": "687#2158#5492#225_687#2172#486685#158_687#2163#5560#206_687#2164#5583#845_687#2165#5588#633_687#2166#5613#923_687#2167#5620#530",
-            "pvid": "a425397b-7d8d-4853-89af-b6ad7f92d68a",
+            "tpp_buckets": "687#2158#438910#446_687#2172#486685#155_687#2163#5566#803_687#2164#5581#674_687#2165#5587#279_687#2166#5612#251_687#2167#5618#311",
+            "pvid": "eda11099-d73c-4948-8ad9-7ba423a6af3f",
             "hitDocs": 159,
             "listno": 8,
             "star_rating": 4.8,
@@ -2537,7 +2537,7 @@
             "currency": "USD",
             "pagePos": 8,
             "prod": 1005010302901724,
-            "algo_pvid": "a425397b-7d8d-4853-89af-b6ad7f92d68a",
+            "algo_pvid": "eda11099-d73c-4948-8ad9-7ba423a6af3f",
             "hit_19_forbidden": false,
             "query": "",
             "bizScene": "shop_general_search_buyer",
@@ -2555,14 +2555,14 @@
       }
     },
     {
-      "product_id": "1005010425880598",
+      "product_id": "3256810239565846",
       "title": "Baseus 10000mAh Power Bank 22.5W Built-In Dual USB-C Cable Thinner Fast Charging for iPhone 17 Pro Max Samsung S25 Xiaomi Poco",
-      "url": "https://www.aliexpress.com/item/3256810239565846.html?pdp_npi=4%40dis%21USD%21US%20%2485.70%21US%20%2434.99%21%21%2185.70%2134.99%21%4021613b2717961585866312962e0f23%2112000052381500039%21sh%21US%210%21X",
+      "url": "https://www.aliexpress.com/item/3256810239565846.html?pdp_npi=4%40dis%21USD%21US%20%2485.70%21US%20%2434.99%21%21%2185.70%2134.99%21%400b0fe32e17961700732156449e0df8%2112000052381500039%21sh%21US%210%21X",
       "price": 34.99,
       "currency": "USD",
       "original_price": 85.7,
       "rating": 4.9,
-      "review_count": 3627,
+      "review_count": 3628,
       "sold_count": 16375,
       "image": "https://ae-pic-a1.aliexpress-media.com/kf/S93dd085b5adc406fa3a69ea59e208297y.jpg_350x350.jpg",
       "original": {
@@ -2712,7 +2712,7 @@
           "starHeight": 30,
           "starRating": 4.9
         },
-        "feedbacks": 3627,
+        "feedbacks": 3628,
         "formatedPiecePriceStr": "US $85.70",
         "formatedPromotionPiecePriceStr": "US $34.99",
         "id": 1005010425880598,
@@ -2727,7 +2727,7 @@
           }
         },
         "orders": 16375,
-        "pcDetailUrl": "//www.aliexpress.com/item/3256810239565846.html?pdp_npi=4%40dis%21USD%21US%20%2485.70%21US%20%2434.99%21%21%2185.70%2134.99%21%4021613b2717961585866312962e0f23%2112000052381500039%21sh%21US%210%21X",
+        "pcDetailUrl": "//www.aliexpress.com/item/3256810239565846.html?pdp_npi=4%40dis%21USD%21US%20%2485.70%21US%20%2434.99%21%21%2185.70%2134.99%21%400b0fe32e17961700732156449e0df8%2112000052381500039%21sh%21US%210%21X",
         "piecePriceMoney": {
           "amount": 85.7,
           "cent": 8570,
@@ -2788,7 +2788,7 @@
           "isDsaRiskItem": false,
           "riskType": null,
           "category_id_path": "202192403,100001205,200002222",
-          "umpCostTime": "43",
+          "umpCostTime": "44",
           "pdpNpiTag": "[\"-2000\"]",
           "DISCOUNTED_PRICE_GAB_CODE": "DISCOUNTED_PRICE_ATMS_DEFAULT",
           "super_deal_product": false
@@ -2810,7 +2810,7 @@
         "tagResultIds": [],
         "trace": {
           "utLogMap": {
-            "traceid": "21613b2717961585866312962e0f23",
+            "traceid": "0b0fe32e17961700732156449e0df8",
             "x_object_type": "item",
             "is_detail_next": 1,
             "pageSize": 24,
@@ -2818,10 +2818,10 @@
             "sort_by": "default_default",
             "mixrank_success": false,
             "countryId": "US",
-            "algo_exp_id": "a425397b-7d8d-4853-89af-b6ad7f92d68a-9",
+            "algo_exp_id": "eda11099-d73c-4948-8ad9-7ba423a6af3f-9",
             "scene": "search",
-            "tpp_buckets": "687#2158#5492#225_687#2172#486685#158_687#2163#5560#206_687#2164#5583#845_687#2165#5588#633_687#2166#5613#923_687#2167#5620#530",
-            "pvid": "a425397b-7d8d-4853-89af-b6ad7f92d68a",
+            "tpp_buckets": "687#2158#438910#446_687#2172#486685#155_687#2163#5566#803_687#2164#5581#674_687#2165#5587#279_687#2166#5612#251_687#2167#5618#311",
+            "pvid": "eda11099-d73c-4948-8ad9-7ba423a6af3f",
             "hitDocs": 159,
             "listno": 9,
             "star_rating": 4.9,
@@ -2829,7 +2829,7 @@
             "currency": "USD",
             "pagePos": 9,
             "prod": 1005010425880598,
-            "algo_pvid": "a425397b-7d8d-4853-89af-b6ad7f92d68a",
+            "algo_pvid": "eda11099-d73c-4948-8ad9-7ba423a6af3f",
             "hit_19_forbidden": false,
             "query": "",
             "bizScene": "shop_general_search_buyer",
@@ -2847,9 +2847,9 @@
       }
     },
     {
-      "product_id": "1005013108610862",
+      "product_id": "3256812922296110",
       "title": "Baseus 100W Cable USB Type C for iPhone 18 17 16  Pro Max Plus Charger Cable Type-C for Macbook Pro ipad PD Cable Fast Charging",
-      "url": "https://www.aliexpress.com/item/3256812922296110.html?pdp_npi=4%40dis%21USD%21US%20%245.48%21US%20%241.09%21%21%215.48%211.09%21%4021613b2717961585866312962e0f23%2112000060299651760%21sh%21US%210%21X",
+      "url": "https://www.aliexpress.com/item/3256812922296110.html?pdp_npi=4%40dis%21USD%21US%20%245.48%21US%20%241.09%21%21%215.48%211.09%21%400b0fe32e17961700732156449e0df8%2112000060299651760%21sh%21US%210%21X",
       "price": 1.09,
       "currency": "USD",
       "original_price": 5.48,
@@ -2998,7 +2998,7 @@
           }
         },
         "orders": 1795,
-        "pcDetailUrl": "//www.aliexpress.com/item/3256812922296110.html?pdp_npi=4%40dis%21USD%21US%20%245.48%21US%20%241.09%21%21%215.48%211.09%21%4021613b2717961585866312962e0f23%2112000060299651760%21sh%21US%210%21X",
+        "pcDetailUrl": "//www.aliexpress.com/item/3256812922296110.html?pdp_npi=4%40dis%21USD%21US%20%245.48%21US%20%241.09%21%21%215.48%211.09%21%400b0fe32e17961700732156449e0df8%2112000060299651760%21sh%21US%210%21X",
         "piecePriceMoney": {
           "amount": 5.48,
           "cent": 548,
@@ -3059,7 +3059,7 @@
           "isDsaRiskItem": false,
           "riskType": null,
           "category_id_path": "202192403,100001205,440504",
-          "umpCostTime": "43",
+          "umpCostTime": "44",
           "pdpNpiTag": "[\"-2000\"]",
           "DISCOUNTED_PRICE_GAB_CODE": "DISCOUNTED_PRICE_ATMS_DEFAULT",
           "super_deal_product": false
@@ -3081,7 +3081,7 @@
         "tagResultIds": [],
         "trace": {
           "utLogMap": {
-            "traceid": "21613b2717961585866312962e0f23",
+            "traceid": "0b0fe32e17961700732156449e0df8",
             "x_object_type": "item",
             "is_detail_next": 1,
             "pageSize": 24,
@@ -3089,10 +3089,10 @@
             "sort_by": "default_default",
             "mixrank_success": false,
             "countryId": "US",
-            "algo_exp_id": "a425397b-7d8d-4853-89af-b6ad7f92d68a-10",
+            "algo_exp_id": "eda11099-d73c-4948-8ad9-7ba423a6af3f-10",
             "scene": "search",
-            "tpp_buckets": "687#2158#5492#225_687#2172#486685#158_687#2163#5560#206_687#2164#5583#845_687#2165#5588#633_687#2166#5613#923_687#2167#5620#530",
-            "pvid": "a425397b-7d8d-4853-89af-b6ad7f92d68a",
+            "tpp_buckets": "687#2158#438910#446_687#2172#486685#155_687#2163#5566#803_687#2164#5581#674_687#2165#5587#279_687#2166#5612#251_687#2167#5618#311",
+            "pvid": "eda11099-d73c-4948-8ad9-7ba423a6af3f",
             "hitDocs": 159,
             "listno": 10,
             "star_rating": 4.9,
@@ -3100,7 +3100,7 @@
             "currency": "USD",
             "pagePos": 10,
             "prod": 1005013108610862,
-            "algo_pvid": "a425397b-7d8d-4853-89af-b6ad7f92d68a",
+            "algo_pvid": "eda11099-d73c-4948-8ad9-7ba423a6af3f",
             "hit_19_forbidden": false,
             "query": "",
             "bizScene": "shop_general_search_buyer",
@@ -3118,14 +3118,14 @@
       }
     },
     {
-      "product_id": "1005008448321383",
+      "product_id": "3256808262006631",
       "title": "Baseus 100W Power Bank 20000mAh Capacity PD Fast Charging Battery Charger Powerbank For Laptops MacBook iPhone Samsung Xiaomi",
-      "url": "https://www.aliexpress.com/item/3256808262006631.html?pdp_npi=4%40dis%21USD%21US%20%24133.32%21US%20%2449.33%21%21%21133.32%2149.33%21%4021613b2717961585866312962e0f23%2112000045186020093%21sh%21US%210%21X",
+      "url": "https://www.aliexpress.com/item/3256808262006631.html?pdp_npi=4%40dis%21USD%21US%20%24133.32%21US%20%2449.33%21%21%21133.32%2149.33%21%400b0fe32e17961700732156449e0df8%2112000045186020093%21sh%21US%210%21X",
       "price": 49.33,
       "currency": "USD",
       "original_price": 133.32,
       "rating": 4.9,
-      "review_count": 1552,
+      "review_count": 1554,
       "sold_count": 9217,
       "image": "https://ae-pic-a1.aliexpress-media.com/kf/S92f818da7218483b83ffc321cc59232dP.jpg_350x350.jpg",
       "original": {
@@ -3275,7 +3275,7 @@
           "starHeight": 30,
           "starRating": 4.9
         },
-        "feedbacks": 1552,
+        "feedbacks": 1554,
         "formatedPiecePriceStr": "US $133.32",
         "formatedPromotionPiecePriceStr": "US $49.33",
         "id": 1005008448321383,
@@ -3290,7 +3290,7 @@
           }
         },
         "orders": 9217,
-        "pcDetailUrl": "//www.aliexpress.com/item/3256808262006631.html?pdp_npi=4%40dis%21USD%21US%20%24133.32%21US%20%2449.33%21%21%21133.32%2149.33%21%4021613b2717961585866312962e0f23%2112000045186020093%21sh%21US%210%21X",
+        "pcDetailUrl": "//www.aliexpress.com/item/3256808262006631.html?pdp_npi=4%40dis%21USD%21US%20%24133.32%21US%20%2449.33%21%21%21133.32%2149.33%21%400b0fe32e17961700732156449e0df8%2112000045186020093%21sh%21US%210%21X",
         "piecePriceMoney": {
           "amount": 133.32,
           "cent": 13332,
@@ -3351,7 +3351,7 @@
           "isDsaRiskItem": false,
           "riskType": null,
           "category_id_path": "202192403,100001205,200002222",
-          "umpCostTime": "43",
+          "umpCostTime": "44",
           "pdpNpiTag": "[\"-2000\"]",
           "DISCOUNTED_PRICE_GAB_CODE": "DISCOUNTED_PRICE_ATMS_DEFAULT",
           "super_deal_product": false
@@ -3373,7 +3373,7 @@
         "tagResultIds": [],
         "trace": {
           "utLogMap": {
-            "traceid": "21613b2717961585866312962e0f23",
+            "traceid": "0b0fe32e17961700732156449e0df8",
             "x_object_type": "item",
             "is_detail_next": 1,
             "pageSize": 24,
@@ -3381,10 +3381,10 @@
             "sort_by": "default_default",
             "mixrank_success": false,
             "countryId": "US",
-            "algo_exp_id": "a425397b-7d8d-4853-89af-b6ad7f92d68a-11",
+            "algo_exp_id": "eda11099-d73c-4948-8ad9-7ba423a6af3f-11",
             "scene": "search",
-            "tpp_buckets": "687#2158#5492#225_687#2172#486685#158_687#2163#5560#206_687#2164#5583#845_687#2165#5588#633_687#2166#5613#923_687#2167#5620#530",
-            "pvid": "a425397b-7d8d-4853-89af-b6ad7f92d68a",
+            "tpp_buckets": "687#2158#438910#446_687#2172#486685#155_687#2163#5566#803_687#2164#5581#674_687#2165#5587#279_687#2166#5612#251_687#2167#5618#311",
+            "pvid": "eda11099-d73c-4948-8ad9-7ba423a6af3f",
             "hitDocs": 159,
             "listno": 11,
             "star_rating": 4.9,
@@ -3392,7 +3392,7 @@
             "currency": "USD",
             "pagePos": 11,
             "prod": 1005008448321383,
-            "algo_pvid": "a425397b-7d8d-4853-89af-b6ad7f92d68a",
+            "algo_pvid": "eda11099-d73c-4948-8ad9-7ba423a6af3f",
             "hit_19_forbidden": false,
             "query": "",
             "bizScene": "shop_general_search_buyer",
@@ -3410,14 +3410,14 @@
       }
     },
     {
-      "product_id": "1005009205983512",
+      "product_id": "3256809019668760",
       "title": "Baseus GaN Charger Universal Travel Adapter Built in 70W Retractable Cable 2AC 2 USB-A Type-C Fast Charging EU/UK/USA/AUS",
-      "url": "https://www.aliexpress.com/item/3256809019668760.html?pdp_npi=4%40dis%21USD%21US%20%24108.48%21US%20%2437.56%21%21%21108.48%2137.56%21%4021613b2717961585866312962e0f23%2112000052932279819%21sh%21US%210%21X",
+      "url": "https://www.aliexpress.com/item/3256809019668760.html?pdp_npi=4%40dis%21USD%21US%20%24108.48%21US%20%2437.56%21%21%21108.48%2137.56%21%400b0fe32e17961700732156449e0df8%2112000052932279819%21sh%21US%210%21X",
       "price": 37.56,
       "currency": "USD",
       "original_price": 108.48,
       "rating": 4.9,
-      "review_count": 693,
+      "review_count": 695,
       "sold_count": 7959,
       "image": "https://ae-pic-a1.aliexpress-media.com/kf/S0d23ef0cc9574609bbf931a9a2fcea2ep.jpg_350x350.jpg",
       "original": {
@@ -3567,7 +3567,7 @@
           "starHeight": 30,
           "starRating": 4.9
         },
-        "feedbacks": 693,
+        "feedbacks": 695,
         "formatedPiecePriceStr": "US $108.48",
         "formatedPromotionPiecePriceStr": "US $37.56",
         "id": 1005009205983512,
@@ -3582,7 +3582,7 @@
           }
         },
         "orders": 7959,
-        "pcDetailUrl": "//www.aliexpress.com/item/3256809019668760.html?pdp_npi=4%40dis%21USD%21US%20%24108.48%21US%20%2437.56%21%21%21108.48%2137.56%21%4021613b2717961585866312962e0f23%2112000052932279819%21sh%21US%210%21X",
+        "pcDetailUrl": "//www.aliexpress.com/item/3256809019668760.html?pdp_npi=4%40dis%21USD%21US%20%24108.48%21US%20%2437.56%21%21%21108.48%2137.56%21%400b0fe32e17961700732156449e0df8%2112000052932279819%21sh%21US%210%21X",
         "piecePriceMoney": {
           "amount": 108.48,
           "cent": 10848,
@@ -3643,7 +3643,7 @@
           "isDsaRiskItem": false,
           "riskType": null,
           "category_id_path": "202192403,100001205,410204",
-          "umpCostTime": "43",
+          "umpCostTime": "44",
           "pdpNpiTag": "[\"-2000\"]",
           "DISCOUNTED_PRICE_GAB_CODE": "DISCOUNTED_PRICE_ATMS_DEFAULT",
           "super_deal_product": false
@@ -3665,7 +3665,7 @@
         "tagResultIds": [],
         "trace": {
           "utLogMap": {
-            "traceid": "21613b2717961585866312962e0f23",
+            "traceid": "0b0fe32e17961700732156449e0df8",
             "x_object_type": "item",
             "is_detail_next": 1,
             "pageSize": 24,
@@ -3673,10 +3673,10 @@
             "sort_by": "default_default",
             "mixrank_success": false,
             "countryId": "US",
-            "algo_exp_id": "a425397b-7d8d-4853-89af-b6ad7f92d68a-12",
+            "algo_exp_id": "eda11099-d73c-4948-8ad9-7ba423a6af3f-12",
             "scene": "search",
-            "tpp_buckets": "687#2158#5492#225_687#2172#486685#158_687#2163#5560#206_687#2164#5583#845_687#2165#5588#633_687#2166#5613#923_687#2167#5620#530",
-            "pvid": "a425397b-7d8d-4853-89af-b6ad7f92d68a",
+            "tpp_buckets": "687#2158#438910#446_687#2172#486685#155_687#2163#5566#803_687#2164#5581#674_687#2165#5587#279_687#2166#5612#251_687#2167#5618#311",
+            "pvid": "eda11099-d73c-4948-8ad9-7ba423a6af3f",
             "hitDocs": 159,
             "listno": 12,
             "star_rating": 4.9,
@@ -3684,7 +3684,7 @@
             "currency": "USD",
             "pagePos": 12,
             "prod": 1005009205983512,
-            "algo_pvid": "a425397b-7d8d-4853-89af-b6ad7f92d68a",
+            "algo_pvid": "eda11099-d73c-4948-8ad9-7ba423a6af3f",
             "hit_19_forbidden": false,
             "query": "",
             "bizScene": "shop_general_search_buyer",
@@ -3702,9 +3702,9 @@
       }
     },
     {
-      "product_id": "1005009187146996",
+      "product_id": "3256809000832244",
       "title": "Baseus Magnetic Car Phone Holder Vacuum Suction Cup Stand 360° Rotation Мagnet Holder For iPhone Gym/Driving Vacuum Phone Stand",
-      "url": "https://www.aliexpress.com/item/3256809000832244.html?pdp_npi=4%40dis%21USD%21US%20%2426.29%21US%20%247.77%21%21%2126.29%217.77%21%4021613b2717961585866312962e0f23%2112000048251707149%21sh%21US%210%21X",
+      "url": "https://www.aliexpress.com/item/3256809000832244.html?pdp_npi=4%40dis%21USD%21US%20%2426.29%21US%20%247.77%21%21%2126.29%217.77%21%400b0fe32e17961700732156449e0df8%2112000048251707149%21sh%21US%210%21X",
       "price": 7.77,
       "currency": "USD",
       "original_price": 26.29,
@@ -3857,7 +3857,7 @@
           }
         },
         "orders": 4344,
-        "pcDetailUrl": "//www.aliexpress.com/item/3256809000832244.html?pdp_npi=4%40dis%21USD%21US%20%2426.29%21US%20%247.77%21%21%2126.29%217.77%21%4021613b2717961585866312962e0f23%2112000048251707149%21sh%21US%210%21X",
+        "pcDetailUrl": "//www.aliexpress.com/item/3256809000832244.html?pdp_npi=4%40dis%21USD%21US%20%2426.29%21US%20%247.77%21%21%2126.29%217.77%21%400b0fe32e17961700732156449e0df8%2112000048251707149%21sh%21US%210%21X",
         "piecePriceMoney": {
           "amount": 26.29,
           "cent": 2629,
@@ -3918,7 +3918,7 @@
           "isDsaRiskItem": false,
           "riskType": null,
           "category_id_path": "202192403,202228620,5093004",
-          "umpCostTime": "43",
+          "umpCostTime": "44",
           "pdpNpiTag": "[\"-2000\"]",
           "DISCOUNTED_PRICE_GAB_CODE": "DISCOUNTED_PRICE_ATMS_DEFAULT",
           "super_deal_product": false
@@ -3940,7 +3940,7 @@
         "tagResultIds": [],
         "trace": {
           "utLogMap": {
-            "traceid": "21613b2717961585866312962e0f23",
+            "traceid": "0b0fe32e17961700732156449e0df8",
             "x_object_type": "item",
             "is_detail_next": 1,
             "pageSize": 24,
@@ -3948,10 +3948,10 @@
             "sort_by": "default_default",
             "mixrank_success": false,
             "countryId": "US",
-            "algo_exp_id": "a425397b-7d8d-4853-89af-b6ad7f92d68a-13",
+            "algo_exp_id": "eda11099-d73c-4948-8ad9-7ba423a6af3f-13",
             "scene": "search",
-            "tpp_buckets": "687#2158#5492#225_687#2172#486685#158_687#2163#5560#206_687#2164#5583#845_687#2165#5588#633_687#2166#5613#923_687#2167#5620#530",
-            "pvid": "a425397b-7d8d-4853-89af-b6ad7f92d68a",
+            "tpp_buckets": "687#2158#438910#446_687#2172#486685#155_687#2163#5566#803_687#2164#5581#674_687#2165#5587#279_687#2166#5612#251_687#2167#5618#311",
+            "pvid": "eda11099-d73c-4948-8ad9-7ba423a6af3f",
             "hitDocs": 159,
             "listno": 13,
             "star_rating": 4.8,
@@ -3959,7 +3959,7 @@
             "currency": "USD",
             "pagePos": 13,
             "prod": 1005009187146996,
-            "algo_pvid": "a425397b-7d8d-4853-89af-b6ad7f92d68a",
+            "algo_pvid": "eda11099-d73c-4948-8ad9-7ba423a6af3f",
             "hit_19_forbidden": false,
             "query": "",
             "bizScene": "shop_general_search_buyer",
@@ -3977,9 +3977,9 @@
       }
     },
     {
-      "product_id": "1005005544072940",
+      "product_id": "3256805357758188",
       "title": "Baseus Magnetic Wireless Charger Car Phone Holder 15W Fast Charging Wireless Car Charger Holder For iPhone 16 15 14 13 Car Mount",
-      "url": "https://www.aliexpress.com/item/3256805357758188.html?pdp_npi=4%40dis%21USD%21US%20%2437.95%21US%20%2412.87%21%21%2137.95%2112.87%21%4021613b2717961585866312962e0f23%2112000033480892698%21sh%21US%210%21X",
+      "url": "https://www.aliexpress.com/item/3256805357758188.html?pdp_npi=4%40dis%21USD%21US%20%2437.95%21US%20%2412.87%21%21%2137.95%2112.87%21%400b0fe32e17961700732156449e0df8%2112000033480892698%21sh%21US%210%21X",
       "price": 12.87,
       "currency": "USD",
       "original_price": 37.95,
@@ -4149,7 +4149,7 @@
           }
         },
         "orders": 5174,
-        "pcDetailUrl": "//www.aliexpress.com/item/3256805357758188.html?pdp_npi=4%40dis%21USD%21US%20%2437.95%21US%20%2412.87%21%21%2137.95%2112.87%21%4021613b2717961585866312962e0f23%2112000033480892698%21sh%21US%210%21X",
+        "pcDetailUrl": "//www.aliexpress.com/item/3256805357758188.html?pdp_npi=4%40dis%21USD%21US%20%2437.95%21US%20%2412.87%21%21%2137.95%2112.87%21%400b0fe32e17961700732156449e0df8%2112000033480892698%21sh%21US%210%21X",
         "piecePriceMoney": {
           "amount": 37.95,
           "cent": 3795,
@@ -4210,7 +4210,7 @@
           "isDsaRiskItem": false,
           "riskType": null,
           "category_id_path": "202192403,100001205,201201509",
-          "umpCostTime": "43",
+          "umpCostTime": "44",
           "pdpNpiTag": "[\"-2000\"]",
           "DISCOUNTED_PRICE_GAB_CODE": "DISCOUNTED_PRICE_ATMS_DEFAULT",
           "super_deal_product": false
@@ -4232,7 +4232,7 @@
         "tagResultIds": [],
         "trace": {
           "utLogMap": {
-            "traceid": "21613b2717961585866312962e0f23",
+            "traceid": "0b0fe32e17961700732156449e0df8",
             "x_object_type": "item",
             "is_detail_next": 1,
             "pageSize": 24,
@@ -4240,10 +4240,10 @@
             "sort_by": "default_default",
             "mixrank_success": false,
             "countryId": "US",
-            "algo_exp_id": "a425397b-7d8d-4853-89af-b6ad7f92d68a-14",
+            "algo_exp_id": "eda11099-d73c-4948-8ad9-7ba423a6af3f-14",
             "scene": "search",
-            "tpp_buckets": "687#2158#5492#225_687#2172#486685#158_687#2163#5560#206_687#2164#5583#845_687#2165#5588#633_687#2166#5613#923_687#2167#5620#530",
-            "pvid": "a425397b-7d8d-4853-89af-b6ad7f92d68a",
+            "tpp_buckets": "687#2158#438910#446_687#2172#486685#155_687#2163#5566#803_687#2164#5581#674_687#2165#5587#279_687#2166#5612#251_687#2167#5618#311",
+            "pvid": "eda11099-d73c-4948-8ad9-7ba423a6af3f",
             "hitDocs": 159,
             "listno": 14,
             "star_rating": 4.8,
@@ -4251,7 +4251,7 @@
             "currency": "USD",
             "pagePos": 14,
             "prod": 1005005544072940,
-            "algo_pvid": "a425397b-7d8d-4853-89af-b6ad7f92d68a",
+            "algo_pvid": "eda11099-d73c-4948-8ad9-7ba423a6af3f",
             "hit_19_forbidden": false,
             "query": "",
             "bizScene": "shop_general_search_buyer",
@@ -4269,14 +4269,14 @@
       }
     },
     {
-      "product_id": "1005011551096285",
+      "product_id": "3256811364781533",
       "title": "Baseus 45W GaN Charger For iPhone 17 16 15 Pro Max Samsung Galaxy Fast Charger Phone Charger USB C Charger Portable PD Charger",
-      "url": "https://www.aliexpress.com/item/3256811364781533.html?pdp_npi=4%40dis%21USD%21US%20%2438.95%21US%20%248.36%21%21%2138.95%218.36%21%4021613b2717961585866312962e0f23%2112000056134209971%21sh%21US%210%21X",
+      "url": "https://www.aliexpress.com/item/3256811364781533.html?pdp_npi=4%40dis%21USD%21US%20%2438.95%21US%20%248.36%21%21%2138.95%218.36%21%400b0fe32e17961700732156449e0df8%2112000056134209971%21sh%21US%210%21X",
       "price": 8.36,
       "currency": "USD",
       "original_price": 38.95,
       "rating": 4.9,
-      "review_count": 2766,
+      "review_count": 2770,
       "sold_count": 19449,
       "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sd8fa24cfd6664291bf1de190cde4885a4.jpg_350x350.jpg",
       "original": {
@@ -4426,7 +4426,7 @@
           "starHeight": 30,
           "starRating": 4.9
         },
-        "feedbacks": 2766,
+        "feedbacks": 2770,
         "formatedPiecePriceStr": "US $38.95",
         "formatedPromotionPiecePriceStr": "US $8.36",
         "id": 1005011551096285,
@@ -4441,7 +4441,7 @@
           }
         },
         "orders": 19449,
-        "pcDetailUrl": "//www.aliexpress.com/item/3256811364781533.html?pdp_npi=4%40dis%21USD%21US%20%2438.95%21US%20%248.36%21%21%2138.95%218.36%21%4021613b2717961585866312962e0f23%2112000056134209971%21sh%21US%210%21X",
+        "pcDetailUrl": "//www.aliexpress.com/item/3256811364781533.html?pdp_npi=4%40dis%21USD%21US%20%2438.95%21US%20%248.36%21%21%2138.95%218.36%21%400b0fe32e17961700732156449e0df8%2112000056134209971%21sh%21US%210%21X",
         "piecePriceMoney": {
           "amount": 38.95,
           "cent": 3895,
@@ -4502,7 +4502,7 @@
           "isDsaRiskItem": false,
           "riskType": null,
           "category_id_path": "202192403,100001205,410204",
-          "umpCostTime": "43",
+          "umpCostTime": "44",
           "pdpNpiTag": "[\"-2000\"]",
           "DISCOUNTED_PRICE_GAB_CODE": "DISCOUNTED_PRICE_ATMS_DEFAULT",
           "super_deal_product": false
@@ -4524,7 +4524,7 @@
         "tagResultIds": [],
         "trace": {
           "utLogMap": {
-            "traceid": "21613b2717961585866312962e0f23",
+            "traceid": "0b0fe32e17961700732156449e0df8",
             "x_object_type": "item",
             "is_detail_next": 1,
             "pageSize": 24,
@@ -4532,10 +4532,10 @@
             "sort_by": "default_default",
             "mixrank_success": false,
             "countryId": "US",
-            "algo_exp_id": "a425397b-7d8d-4853-89af-b6ad7f92d68a-15",
+            "algo_exp_id": "eda11099-d73c-4948-8ad9-7ba423a6af3f-15",
             "scene": "search",
-            "tpp_buckets": "687#2158#5492#225_687#2172#486685#158_687#2163#5560#206_687#2164#5583#845_687#2165#5588#633_687#2166#5613#923_687#2167#5620#530",
-            "pvid": "a425397b-7d8d-4853-89af-b6ad7f92d68a",
+            "tpp_buckets": "687#2158#438910#446_687#2172#486685#155_687#2163#5566#803_687#2164#5581#674_687#2165#5587#279_687#2166#5612#251_687#2167#5618#311",
+            "pvid": "eda11099-d73c-4948-8ad9-7ba423a6af3f",
             "hitDocs": 159,
             "listno": 15,
             "star_rating": 4.9,
@@ -4543,7 +4543,7 @@
             "currency": "USD",
             "pagePos": 15,
             "prod": 1005011551096285,
-            "algo_pvid": "a425397b-7d8d-4853-89af-b6ad7f92d68a",
+            "algo_pvid": "eda11099-d73c-4948-8ad9-7ba423a6af3f",
             "hit_19_forbidden": false,
             "query": "",
             "bizScene": "shop_general_search_buyer",
@@ -4561,14 +4561,14 @@
       }
     },
     {
-      "product_id": "1005008285607100",
+      "product_id": "3256808099292348",
       "title": "Baseus Qi2.2 25W Car Magnetic Wireless Charger For iPhone 17 16 15 Fast Charging For Samsung Xiaomi Car Phone Holder Cooling Fan",
-      "url": "https://www.aliexpress.com/item/3256808099292348.html?pdp_npi=4%40dis%21USD%21US%20%24104.02%21US%20%2433.61%21%21%21104.02%2133.61%21%4021613b2717961585866312962e0f23%2112000050855985646%21sh%21US%210%21X",
+      "url": "https://www.aliexpress.com/item/3256808099292348.html?pdp_npi=4%40dis%21USD%21US%20%24104.02%21US%20%2433.61%21%21%21104.02%2133.61%21%400b0fe32e17961700732156449e0df8%2112000050855985646%21sh%21US%210%21X",
       "price": 33.61,
       "currency": "USD",
       "original_price": 104.02,
       "rating": 4.8,
-      "review_count": 162,
+      "review_count": 163,
       "sold_count": 1416,
       "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sa7a2c52e60764adc80bddac96ac2701fv.jpg_350x350.jpg",
       "original": {
@@ -4718,7 +4718,7 @@
           "starHeight": 30,
           "starRating": 4.8
         },
-        "feedbacks": 162,
+        "feedbacks": 163,
         "formatedPiecePriceStr": "US $104.02",
         "formatedPromotionPiecePriceStr": "US $33.61",
         "id": 1005008285607100,
@@ -4733,7 +4733,7 @@
           }
         },
         "orders": 1416,
-        "pcDetailUrl": "//www.aliexpress.com/item/3256808099292348.html?pdp_npi=4%40dis%21USD%21US%20%24104.02%21US%20%2433.61%21%21%21104.02%2133.61%21%4021613b2717961585866312962e0f23%2112000050855985646%21sh%21US%210%21X",
+        "pcDetailUrl": "//www.aliexpress.com/item/3256808099292348.html?pdp_npi=4%40dis%21USD%21US%20%24104.02%21US%20%2433.61%21%21%21104.02%2133.61%21%400b0fe32e17961700732156449e0df8%2112000050855985646%21sh%21US%210%21X",
         "piecePriceMoney": {
           "amount": 104.02,
           "cent": 10402,
@@ -4794,7 +4794,7 @@
           "isDsaRiskItem": false,
           "riskType": null,
           "category_id_path": "202192403,100001205,201201509",
-          "umpCostTime": "43",
+          "umpCostTime": "44",
           "pdpNpiTag": "[\"-2000\"]",
           "DISCOUNTED_PRICE_GAB_CODE": "DISCOUNTED_PRICE_ATMS_DEFAULT",
           "super_deal_product": false
@@ -4816,7 +4816,7 @@
         "tagResultIds": [],
         "trace": {
           "utLogMap": {
-            "traceid": "21613b2717961585866312962e0f23",
+            "traceid": "0b0fe32e17961700732156449e0df8",
             "x_object_type": "item",
             "is_detail_next": 1,
             "pageSize": 24,
@@ -4824,10 +4824,10 @@
             "sort_by": "default_default",
             "mixrank_success": false,
             "countryId": "US",
-            "algo_exp_id": "a425397b-7d8d-4853-89af-b6ad7f92d68a-16",
+            "algo_exp_id": "eda11099-d73c-4948-8ad9-7ba423a6af3f-16",
             "scene": "search",
-            "tpp_buckets": "687#2158#5492#225_687#2172#486685#158_687#2163#5560#206_687#2164#5583#845_687#2165#5588#633_687#2166#5613#923_687#2167#5620#530",
-            "pvid": "a425397b-7d8d-4853-89af-b6ad7f92d68a",
+            "tpp_buckets": "687#2158#438910#446_687#2172#486685#155_687#2163#5566#803_687#2164#5581#674_687#2165#5587#279_687#2166#5612#251_687#2167#5618#311",
+            "pvid": "eda11099-d73c-4948-8ad9-7ba423a6af3f",
             "hitDocs": 159,
             "listno": 16,
             "star_rating": 4.8,
@@ -4835,7 +4835,7 @@
             "currency": "USD",
             "pagePos": 16,
             "prod": 1005008285607100,
-            "algo_pvid": "a425397b-7d8d-4853-89af-b6ad7f92d68a",
+            "algo_pvid": "eda11099-d73c-4948-8ad9-7ba423a6af3f",
             "hit_19_forbidden": false,
             "query": "",
             "bizScene": "shop_general_search_buyer",
@@ -4853,9 +4853,9 @@
       }
     },
     {
-      "product_id": "1005011853488285",
+      "product_id": "3256811667173533",
       "title": "Baseus 200W 25000mAh Power Bank Dual Retractable USB-C Cables 4-Device Fast Charge Portable External Battery Charger For Laptop",
-      "url": "https://www.aliexpress.com/item/3256811667173533.html?pdp_npi=4%40dis%21USD%21US%20%24199.99%21US%20%2491.99%21%21%21199.99%2191.99%21%4021613b2717961585866312962e0f23%2112000056862582540%21sh%21US%210%21X",
+      "url": "https://www.aliexpress.com/item/3256811667173533.html?pdp_npi=4%40dis%21USD%21US%20%24199.99%21US%20%2491.99%21%21%21199.99%2191.99%21%400b0fe32e17961700732156449e0df8%2112000056862582540%21sh%21US%210%21X",
       "price": 91.99,
       "currency": "USD",
       "original_price": 199.99,
@@ -5008,7 +5008,7 @@
           }
         },
         "orders": 366,
-        "pcDetailUrl": "//www.aliexpress.com/item/3256811667173533.html?pdp_npi=4%40dis%21USD%21US%20%24199.99%21US%20%2491.99%21%21%21199.99%2191.99%21%4021613b2717961585866312962e0f23%2112000056862582540%21sh%21US%210%21X",
+        "pcDetailUrl": "//www.aliexpress.com/item/3256811667173533.html?pdp_npi=4%40dis%21USD%21US%20%24199.99%21US%20%2491.99%21%21%21199.99%2191.99%21%400b0fe32e17961700732156449e0df8%2112000056862582540%21sh%21US%210%21X",
         "piecePriceMoney": {
           "amount": 199.99,
           "cent": 19999,
@@ -5069,7 +5069,7 @@
           "isDsaRiskItem": false,
           "riskType": null,
           "category_id_path": "202192403,100001205,200002222",
-          "umpCostTime": "43",
+          "umpCostTime": "44",
           "pdpNpiTag": "[\"-2000\"]",
           "DISCOUNTED_PRICE_GAB_CODE": "DISCOUNTED_PRICE_ATMS_DEFAULT",
           "super_deal_product": false
@@ -5091,7 +5091,7 @@
         "tagResultIds": [],
         "trace": {
           "utLogMap": {
-            "traceid": "21613b2717961585866312962e0f23",
+            "traceid": "0b0fe32e17961700732156449e0df8",
             "x_object_type": "item",
             "is_detail_next": 1,
             "pageSize": 24,
@@ -5099,10 +5099,10 @@
             "sort_by": "default_default",
             "mixrank_success": false,
             "countryId": "US",
-            "algo_exp_id": "a425397b-7d8d-4853-89af-b6ad7f92d68a-17",
+            "algo_exp_id": "eda11099-d73c-4948-8ad9-7ba423a6af3f-17",
             "scene": "search",
-            "tpp_buckets": "687#2158#5492#225_687#2172#486685#158_687#2163#5560#206_687#2164#5583#845_687#2165#5588#633_687#2166#5613#923_687#2167#5620#530",
-            "pvid": "a425397b-7d8d-4853-89af-b6ad7f92d68a",
+            "tpp_buckets": "687#2158#438910#446_687#2172#486685#155_687#2163#5566#803_687#2164#5581#674_687#2165#5587#279_687#2166#5612#251_687#2167#5618#311",
+            "pvid": "eda11099-d73c-4948-8ad9-7ba423a6af3f",
             "hitDocs": 159,
             "listno": 17,
             "star_rating": 4.8,
@@ -5110,7 +5110,7 @@
             "currency": "USD",
             "pagePos": 17,
             "prod": 1005011853488285,
-            "algo_pvid": "a425397b-7d8d-4853-89af-b6ad7f92d68a",
+            "algo_pvid": "eda11099-d73c-4948-8ad9-7ba423a6af3f",
             "hit_19_forbidden": false,
             "query": "",
             "bizScene": "shop_general_search_buyer",
@@ -5128,9 +5128,9 @@
       }
     },
     {
-      "product_id": "1005009094486800",
+      "product_id": "3256808908172048",
       "title": "Baseus 30W Car Charger Fast Charging Dual Port USB Type-C PD QC FCP AFC For iPhone 16 15 Samsung S24 S25 Xiaomi Huawei Tablet",
-      "url": "https://www.aliexpress.com/item/3256808908172048.html?pdp_npi=4%40dis%21USD%21US%20%246.31%21US%20%241.09%21%21%216.31%211.09%21%4021613b2717961585866312962e0f23%2112000047893821462%21sh%21US%210%21X",
+      "url": "https://www.aliexpress.com/item/3256808908172048.html?pdp_npi=4%40dis%21USD%21US%20%246.31%21US%20%241.09%21%21%216.31%211.09%21%400b0fe32e17961700732156449e0df8%2112000047893821462%21sh%21US%210%21X",
       "price": 1.09,
       "currency": "USD",
       "original_price": 6.31,
@@ -5279,7 +5279,7 @@
           }
         },
         "orders": 11046,
-        "pcDetailUrl": "//www.aliexpress.com/item/3256808908172048.html?pdp_npi=4%40dis%21USD%21US%20%246.31%21US%20%241.09%21%21%216.31%211.09%21%4021613b2717961585866312962e0f23%2112000047893821462%21sh%21US%210%21X",
+        "pcDetailUrl": "//www.aliexpress.com/item/3256808908172048.html?pdp_npi=4%40dis%21USD%21US%20%246.31%21US%20%241.09%21%21%216.31%211.09%21%400b0fe32e17961700732156449e0df8%2112000047893821462%21sh%21US%210%21X",
         "piecePriceMoney": {
           "amount": 6.31,
           "cent": 631,
@@ -5340,7 +5340,7 @@
           "isDsaRiskItem": false,
           "riskType": null,
           "category_id_path": "202192403,100001205,410204",
-          "umpCostTime": "43",
+          "umpCostTime": "44",
           "pdpNpiTag": "[\"-2000\"]",
           "DISCOUNTED_PRICE_GAB_CODE": "DISCOUNTED_PRICE_ATMS_DEFAULT",
           "super_deal_product": false
@@ -5362,7 +5362,7 @@
         "tagResultIds": [],
         "trace": {
           "utLogMap": {
-            "traceid": "21613b2717961585866312962e0f23",
+            "traceid": "0b0fe32e17961700732156449e0df8",
             "x_object_type": "item",
             "is_detail_next": 1,
             "pageSize": 24,
@@ -5370,10 +5370,10 @@
             "sort_by": "default_default",
             "mixrank_success": false,
             "countryId": "US",
-            "algo_exp_id": "a425397b-7d8d-4853-89af-b6ad7f92d68a-18",
+            "algo_exp_id": "eda11099-d73c-4948-8ad9-7ba423a6af3f-18",
             "scene": "search",
-            "tpp_buckets": "687#2158#5492#225_687#2172#486685#158_687#2163#5560#206_687#2164#5583#845_687#2165#5588#633_687#2166#5613#923_687#2167#5620#530",
-            "pvid": "a425397b-7d8d-4853-89af-b6ad7f92d68a",
+            "tpp_buckets": "687#2158#438910#446_687#2172#486685#155_687#2163#5566#803_687#2164#5581#674_687#2165#5587#279_687#2166#5612#251_687#2167#5618#311",
+            "pvid": "eda11099-d73c-4948-8ad9-7ba423a6af3f",
             "hitDocs": 159,
             "listno": 18,
             "star_rating": 4.9,
@@ -5381,7 +5381,7 @@
             "currency": "USD",
             "pagePos": 18,
             "prod": 1005009094486800,
-            "algo_pvid": "a425397b-7d8d-4853-89af-b6ad7f92d68a",
+            "algo_pvid": "eda11099-d73c-4948-8ad9-7ba423a6af3f",
             "hit_19_forbidden": false,
             "query": "",
             "bizScene": "shop_general_search_buyer",
@@ -5399,9 +5399,9 @@
       }
     },
     {
-      "product_id": "1005013134722101",
+      "product_id": "3256812948407349",
       "title": "Baseus Tempered Glass for iPhone 18 17 Pro Max Screen Protector High Definition With Cleaning Kit Anti-Peeping Dust-proof Glass",
-      "url": "https://www.aliexpress.com/item/3256812948407349.html?pdp_npi=4%40dis%21USD%21US%20%2410.48%21US%20%242.21%21%21%2110.48%212.21%21%4021613b2717961585866312962e0f23%2112000060305499445%21sh%21US%210%21X",
+      "url": "https://www.aliexpress.com/item/3256812948407349.html?pdp_npi=4%40dis%21USD%21US%20%2410.48%21US%20%242.21%21%21%2110.48%212.21%21%400b0fe32e17961700732156449e0df8%2112000060305499445%21sh%21US%210%21X",
       "price": 2.21,
       "currency": "USD",
       "original_price": 10.48,
@@ -5550,7 +5550,7 @@
           }
         },
         "orders": 1170,
-        "pcDetailUrl": "//www.aliexpress.com/item/3256812948407349.html?pdp_npi=4%40dis%21USD%21US%20%2410.48%21US%20%242.21%21%21%2110.48%212.21%21%4021613b2717961585866312962e0f23%2112000060305499445%21sh%21US%210%21X",
+        "pcDetailUrl": "//www.aliexpress.com/item/3256812948407349.html?pdp_npi=4%40dis%21USD%21US%20%2410.48%21US%20%242.21%21%21%2110.48%212.21%21%400b0fe32e17961700732156449e0df8%2112000060305499445%21sh%21US%210%21X",
         "piecePriceMoney": {
           "amount": 10.48,
           "cent": 1048,
@@ -5611,7 +5611,7 @@
           "isDsaRiskItem": false,
           "riskType": null,
           "category_id_path": "202192403,202242202,200002107",
-          "umpCostTime": "43",
+          "umpCostTime": "44",
           "pdpNpiTag": "[\"-2000\"]",
           "DISCOUNTED_PRICE_GAB_CODE": "DISCOUNTED_PRICE_ATMS_DEFAULT",
           "super_deal_product": false
@@ -5632,7 +5632,7 @@
         "tagResultIds": [],
         "trace": {
           "utLogMap": {
-            "traceid": "21613b2717961585866312962e0f23",
+            "traceid": "0b0fe32e17961700732156449e0df8",
             "x_object_type": "item",
             "is_detail_next": 1,
             "pageSize": 24,
@@ -5640,10 +5640,10 @@
             "sort_by": "default_default",
             "mixrank_success": false,
             "countryId": "US",
-            "algo_exp_id": "a425397b-7d8d-4853-89af-b6ad7f92d68a-19",
+            "algo_exp_id": "eda11099-d73c-4948-8ad9-7ba423a6af3f-19",
             "scene": "search",
-            "tpp_buckets": "687#2158#5492#225_687#2172#486685#158_687#2163#5560#206_687#2164#5583#845_687#2165#5588#633_687#2166#5613#923_687#2167#5620#530",
-            "pvid": "a425397b-7d8d-4853-89af-b6ad7f92d68a",
+            "tpp_buckets": "687#2158#438910#446_687#2172#486685#155_687#2163#5566#803_687#2164#5581#674_687#2165#5587#279_687#2166#5612#251_687#2167#5618#311",
+            "pvid": "eda11099-d73c-4948-8ad9-7ba423a6af3f",
             "hitDocs": 159,
             "listno": 19,
             "star_rating": 4.7,
@@ -5651,7 +5651,7 @@
             "currency": "USD",
             "pagePos": 19,
             "prod": 1005013134722101,
-            "algo_pvid": "a425397b-7d8d-4853-89af-b6ad7f92d68a",
+            "algo_pvid": "eda11099-d73c-4948-8ad9-7ba423a6af3f",
             "hit_19_forbidden": false,
             "query": "",
             "bizScene": "shop_general_search_buyer",
@@ -5669,14 +5669,14 @@
       }
     },
     {
-      "product_id": "1005010524759727",
+      "product_id": "3256810338444975",
       "title": "【CCC】Baseus 25000mAh 145W Power Bank Built-In Dual USB-C Cable Fast Charge Digital Display Power Bank For Mac iPhone Samsung",
-      "url": "https://www.aliexpress.com/item/3256810338444975.html?pdp_npi=4%40dis%21USD%21US%20%24157.13%21US%20%2462.14%21%21%21157.13%2162.14%21%4021613b2717961585866312962e0f23%2112000052705220294%21sh%21US%210%21X",
+      "url": "https://www.aliexpress.com/item/3256810338444975.html?pdp_npi=4%40dis%21USD%21US%20%24157.13%21US%20%2462.14%21%21%21157.13%2162.14%21%400b0fe32e17961700732156449e0df8%2112000052705220294%21sh%21US%210%21X",
       "price": 62.14,
       "currency": "USD",
       "original_price": 157.13,
       "rating": 4.9,
-      "review_count": 1150,
+      "review_count": 1151,
       "sold_count": 7126,
       "image": "https://ae-pic-a1.aliexpress-media.com/kf/S1d907c20fb6f4fd688d722f0ed97bdaeZ.jpg_350x350.jpg",
       "original": {
@@ -5826,7 +5826,7 @@
           "starHeight": 30,
           "starRating": 4.9
         },
-        "feedbacks": 1150,
+        "feedbacks": 1151,
         "formatedPiecePriceStr": "US $157.13",
         "formatedPromotionPiecePriceStr": "US $62.14",
         "id": 1005010524759727,
@@ -5841,7 +5841,7 @@
           }
         },
         "orders": 7126,
-        "pcDetailUrl": "//www.aliexpress.com/item/3256810338444975.html?pdp_npi=4%40dis%21USD%21US%20%24157.13%21US%20%2462.14%21%21%21157.13%2162.14%21%4021613b2717961585866312962e0f23%2112000052705220294%21sh%21US%210%21X",
+        "pcDetailUrl": "//www.aliexpress.com/item/3256810338444975.html?pdp_npi=4%40dis%21USD%21US%20%24157.13%21US%20%2462.14%21%21%21157.13%2162.14%21%400b0fe32e17961700732156449e0df8%2112000052705220294%21sh%21US%210%21X",
         "piecePriceMoney": {
           "amount": 157.13,
           "cent": 15713,
@@ -5902,7 +5902,7 @@
           "isDsaRiskItem": false,
           "riskType": null,
           "category_id_path": "202192403,100001205,200002222",
-          "umpCostTime": "43",
+          "umpCostTime": "44",
           "pdpNpiTag": "[\"-2000\"]",
           "DISCOUNTED_PRICE_GAB_CODE": "DISCOUNTED_PRICE_ATMS_DEFAULT",
           "super_deal_product": false
@@ -5924,7 +5924,7 @@
         "tagResultIds": [],
         "trace": {
           "utLogMap": {
-            "traceid": "21613b2717961585866312962e0f23",
+            "traceid": "0b0fe32e17961700732156449e0df8",
             "x_object_type": "item",
             "is_detail_next": 1,
             "pageSize": 24,
@@ -5932,10 +5932,10 @@
             "sort_by": "default_default",
             "mixrank_success": false,
             "countryId": "US",
-            "algo_exp_id": "a425397b-7d8d-4853-89af-b6ad7f92d68a-20",
+            "algo_exp_id": "eda11099-d73c-4948-8ad9-7ba423a6af3f-20",
             "scene": "search",
-            "tpp_buckets": "687#2158#5492#225_687#2172#486685#158_687#2163#5560#206_687#2164#5583#845_687#2165#5588#633_687#2166#5613#923_687#2167#5620#530",
-            "pvid": "a425397b-7d8d-4853-89af-b6ad7f92d68a",
+            "tpp_buckets": "687#2158#438910#446_687#2172#486685#155_687#2163#5566#803_687#2164#5581#674_687#2165#5587#279_687#2166#5612#251_687#2167#5618#311",
+            "pvid": "eda11099-d73c-4948-8ad9-7ba423a6af3f",
             "hitDocs": 159,
             "listno": 20,
             "star_rating": 4.9,
@@ -5943,7 +5943,7 @@
             "currency": "USD",
             "pagePos": 20,
             "prod": 1005010524759727,
-            "algo_pvid": "a425397b-7d8d-4853-89af-b6ad7f92d68a",
+            "algo_pvid": "eda11099-d73c-4948-8ad9-7ba423a6af3f",
             "hit_19_forbidden": false,
             "query": "",
             "bizScene": "shop_general_search_buyer",
@@ -5961,9 +5961,9 @@
       }
     },
     {
-      "product_id": "1005003161602319",
+      "product_id": "3256802975287567",
       "title": "Baseus 160W Car Charger Fast Charging PPS PD3.0 USB Type C Car Phone Charge For iPhone 17 16 15 14 Laptops Tablets Xiaomi",
-      "url": "https://www.aliexpress.com/item/3256802975287567.html?pdp_npi=4%40dis%21USD%21US%20%2460.23%21US%20%2417.09%21%21%2160.23%2117.09%21%4021613b2717961585866312962e0f23%2112000057891752630%21sh%21US%210%21X",
+      "url": "https://www.aliexpress.com/item/3256802975287567.html?pdp_npi=4%40dis%21USD%21US%20%2460.23%21US%20%2417.09%21%21%2160.23%2117.09%21%400b0fe32e17961700732156449e0df8%2112000057891752630%21sh%21US%210%21X",
       "price": 17.09,
       "currency": "USD",
       "original_price": 60.23,
@@ -5993,50 +5993,6 @@
             ],
             "position": 3,
             "resourcePositionCode": "STORE_ITEM_LOGISTICS_RESOURCE"
-          },
-          {
-            "atmosphereDTOList": [
-              {
-                "isWarmup": false,
-                "features": {
-                  "umpPromotionId": [
-                    5000000218577038
-                  ]
-                },
-                "atmosphereCode": "bigSale_atm",
-                "materials": [
-                  {
-                    "features": {},
-                    "width": 275,
-                    "materialCode": "search_item_icon",
-                    "type": "IMAGE",
-                    "value": "https://ae-pic-a1.aliexpress-media.com/kf/S5c63ed5cd0314ba8bb7105208cddbf0bJ.png",
-                    "height": 64
-                  }
-                ],
-                "id": "581046",
-                "priority": 16
-              },
-              {
-                "isWarmup": false,
-                "features": {},
-                "atmosphereCode": "common_brand_plus_atm",
-                "materials": [
-                  {
-                    "features": {},
-                    "width": 162,
-                    "materialCode": "search_item_icon",
-                    "type": "IMAGE",
-                    "value": "https://ae-pic-a1.aliexpress-media.com/kf/Sb008eb53e92f463eb0a2c17c539df530h.png",
-                    "height": 64
-                  }
-                ],
-                "id": "568260",
-                "priority": 12
-              }
-            ],
-            "position": 1,
-            "resourcePositionCode": "STORE_ITEM_TILTE_RESOURCE"
           },
           {
             "atmosphereDTOList": [
@@ -6107,6 +6063,50 @@
             ],
             "position": 2,
             "resourcePositionCode": "STORE_ITEM_SELLINGPOINTS_RESOURCE"
+          },
+          {
+            "atmosphereDTOList": [
+              {
+                "isWarmup": false,
+                "features": {
+                  "umpPromotionId": [
+                    5000000218577038
+                  ]
+                },
+                "atmosphereCode": "bigSale_atm",
+                "materials": [
+                  {
+                    "features": {},
+                    "width": 275,
+                    "materialCode": "search_item_icon",
+                    "type": "IMAGE",
+                    "value": "https://ae-pic-a1.aliexpress-media.com/kf/S5c63ed5cd0314ba8bb7105208cddbf0bJ.png",
+                    "height": 64
+                  }
+                ],
+                "id": "581046",
+                "priority": 16
+              },
+              {
+                "isWarmup": false,
+                "features": {},
+                "atmosphereCode": "common_brand_plus_atm",
+                "materials": [
+                  {
+                    "features": {},
+                    "width": 162,
+                    "materialCode": "search_item_icon",
+                    "type": "IMAGE",
+                    "value": "https://ae-pic-a1.aliexpress-media.com/kf/Sb008eb53e92f463eb0a2c17c539df530h.png",
+                    "height": 64
+                  }
+                ],
+                "id": "568260",
+                "priority": 12
+              }
+            ],
+            "position": 1,
+            "resourcePositionCode": "STORE_ITEM_TILTE_RESOURCE"
           }
         ],
         "averageStar": 4.9,
@@ -6133,7 +6133,7 @@
           }
         },
         "orders": 2623,
-        "pcDetailUrl": "//www.aliexpress.com/item/3256802975287567.html?pdp_npi=4%40dis%21USD%21US%20%2460.23%21US%20%2417.09%21%21%2160.23%2117.09%21%4021613b2717961585866312962e0f23%2112000057891752630%21sh%21US%210%21X",
+        "pcDetailUrl": "//www.aliexpress.com/item/3256802975287567.html?pdp_npi=4%40dis%21USD%21US%20%2460.23%21US%20%2417.09%21%21%2160.23%2117.09%21%400b0fe32e17961700732156449e0df8%2112000057891752630%21sh%21US%210%21X",
         "piecePriceMoney": {
           "amount": 60.23,
           "cent": 6023,
@@ -6194,7 +6194,7 @@
           "isDsaRiskItem": false,
           "riskType": null,
           "category_id_path": "202192403,100001205,410204",
-          "umpCostTime": "43",
+          "umpCostTime": "44",
           "pdpNpiTag": "[\"-2000\"]",
           "DISCOUNTED_PRICE_GAB_CODE": "DISCOUNTED_PRICE_ATMS_DEFAULT",
           "super_deal_product": false
@@ -6216,7 +6216,7 @@
         "tagResultIds": [],
         "trace": {
           "utLogMap": {
-            "traceid": "21613b2717961585866312962e0f23",
+            "traceid": "0b0fe32e17961700732156449e0df8",
             "x_object_type": "item",
             "is_detail_next": 1,
             "pageSize": 24,
@@ -6224,10 +6224,10 @@
             "sort_by": "default_default",
             "mixrank_success": false,
             "countryId": "US",
-            "algo_exp_id": "a425397b-7d8d-4853-89af-b6ad7f92d68a-21",
+            "algo_exp_id": "eda11099-d73c-4948-8ad9-7ba423a6af3f-21",
             "scene": "search",
-            "tpp_buckets": "687#2158#5492#225_687#2172#486685#158_687#2163#5560#206_687#2164#5583#845_687#2165#5588#633_687#2166#5613#923_687#2167#5620#530",
-            "pvid": "a425397b-7d8d-4853-89af-b6ad7f92d68a",
+            "tpp_buckets": "687#2158#438910#446_687#2172#486685#155_687#2163#5566#803_687#2164#5581#674_687#2165#5587#279_687#2166#5612#251_687#2167#5618#311",
+            "pvid": "eda11099-d73c-4948-8ad9-7ba423a6af3f",
             "hitDocs": 159,
             "listno": 21,
             "star_rating": 4.9,
@@ -6235,7 +6235,7 @@
             "currency": "USD",
             "pagePos": 21,
             "prod": 1005003161602319,
-            "algo_pvid": "a425397b-7d8d-4853-89af-b6ad7f92d68a",
+            "algo_pvid": "eda11099-d73c-4948-8ad9-7ba423a6af3f",
             "hit_19_forbidden": false,
             "query": "",
             "bizScene": "shop_general_search_buyer",
@@ -6253,14 +6253,14 @@
       }
     },
     {
-      "product_id": "1005013108708177",
+      "product_id": "3256812922393425",
       "title": "Baseus Magnetic Case For iPhone 18 Pro Max Wireless Charging For Magsafe Case For iPhone 17 Pro Max Slim Thin Clear Cover Case",
-      "url": "https://www.aliexpress.com/item/3256812922393425.html?pdp_npi=4%40dis%21USD%21US%20%2420.69%21US%20%2410.94%21%21%2120.69%2110.94%21%4021613b2717961585866312962e0f23%2112000060243065514%21sh%21US%210%21X",
+      "url": "https://www.aliexpress.com/item/3256812922393425.html?pdp_npi=4%40dis%21USD%21US%20%2420.69%21US%20%2410.94%21%21%2120.69%2110.94%21%400b0fe32e17961700732156449e0df8%2112000060243065514%21sh%21US%210%21X",
       "price": 10.94,
       "currency": "USD",
       "original_price": 20.69,
       "rating": 4.8,
-      "review_count": 61,
+      "review_count": 62,
       "sold_count": 809,
       "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sf0890501798f48c0827d595ca66eb563q.jpg_350x350.jpg",
       "original": {
@@ -6402,7 +6402,7 @@
           }
         ],
         "averageStar": 4.8,
-        "averageStarRate": 96.7,
+        "averageStarRate": 96.8,
         "bigSaleProduct": false,
         "evaluateInfo": {
           "starWidth": 33,
@@ -6410,7 +6410,7 @@
           "starHeight": 30,
           "starRating": 4.8
         },
-        "feedbacks": 61,
+        "feedbacks": 62,
         "formatedPiecePriceStr": "US $20.69",
         "formatedPromotionPiecePriceStr": "US $10.94",
         "id": 1005013108708177,
@@ -6425,7 +6425,7 @@
           }
         },
         "orders": 809,
-        "pcDetailUrl": "//www.aliexpress.com/item/3256812922393425.html?pdp_npi=4%40dis%21USD%21US%20%2420.69%21US%20%2410.94%21%21%2120.69%2110.94%21%4021613b2717961585866312962e0f23%2112000060243065514%21sh%21US%210%21X",
+        "pcDetailUrl": "//www.aliexpress.com/item/3256812922393425.html?pdp_npi=4%40dis%21USD%21US%20%2420.69%21US%20%2410.94%21%21%2120.69%2110.94%21%400b0fe32e17961700732156449e0df8%2112000060243065514%21sh%21US%210%21X",
         "piecePriceMoney": {
           "amount": 20.69,
           "cent": 2069,
@@ -6486,7 +6486,7 @@
           "isDsaRiskItem": false,
           "riskType": null,
           "category_id_path": "202192403,202228401,202229005",
-          "umpCostTime": "43",
+          "umpCostTime": "44",
           "pdpNpiTag": "[\"-2000\"]",
           "DISCOUNTED_PRICE_GAB_CODE": "DISCOUNTED_PRICE_ATMS_DEFAULT",
           "super_deal_product": false
@@ -6507,7 +6507,7 @@
         "tagResultIds": [],
         "trace": {
           "utLogMap": {
-            "traceid": "21613b2717961585866312962e0f23",
+            "traceid": "0b0fe32e17961700732156449e0df8",
             "x_object_type": "item",
             "is_detail_next": 1,
             "pageSize": 24,
@@ -6515,10 +6515,10 @@
             "sort_by": "default_default",
             "mixrank_success": false,
             "countryId": "US",
-            "algo_exp_id": "a425397b-7d8d-4853-89af-b6ad7f92d68a-22",
+            "algo_exp_id": "eda11099-d73c-4948-8ad9-7ba423a6af3f-22",
             "scene": "search",
-            "tpp_buckets": "687#2158#5492#225_687#2172#486685#158_687#2163#5560#206_687#2164#5583#845_687#2165#5588#633_687#2166#5613#923_687#2167#5620#530",
-            "pvid": "a425397b-7d8d-4853-89af-b6ad7f92d68a",
+            "tpp_buckets": "687#2158#438910#446_687#2172#486685#155_687#2163#5566#803_687#2164#5581#674_687#2165#5587#279_687#2166#5612#251_687#2167#5618#311",
+            "pvid": "eda11099-d73c-4948-8ad9-7ba423a6af3f",
             "hitDocs": 159,
             "listno": 22,
             "star_rating": 4.8,
@@ -6526,7 +6526,7 @@
             "currency": "USD",
             "pagePos": 22,
             "prod": 1005013108708177,
-            "algo_pvid": "a425397b-7d8d-4853-89af-b6ad7f92d68a",
+            "algo_pvid": "eda11099-d73c-4948-8ad9-7ba423a6af3f",
             "hit_19_forbidden": false,
             "query": "",
             "bizScene": "shop_general_search_buyer",
@@ -6544,9 +6544,9 @@
       }
     },
     {
-      "product_id": "1005010627780404",
+      "product_id": "3256810441465652",
       "title": "【New Sale】Baseus 100W Charger Fast Charger For iPhone 17 16 Xiaomi Samsung Laptop Tablet Charger PD Charger USB Phone Charger",
-      "url": "https://www.aliexpress.com/item/3256810441465652.html?pdp_npi=4%40dis%21USD%21US%20%24114.98%21US%20%2438.99%21%21%21114.98%2138.99%21%4021613b2717961585866312962e0f23%2112000053180281984%21sh%21US%210%21X",
+      "url": "https://www.aliexpress.com/item/3256810441465652.html?pdp_npi=4%40dis%21USD%21US%20%24114.98%21US%20%2438.99%21%21%21114.98%2138.99%21%400b0fe32e17961700732156449e0df8%2112000053180281984%21sh%21US%210%21X",
       "price": 38.99,
       "currency": "USD",
       "original_price": 114.98,
@@ -6716,7 +6716,7 @@
           }
         },
         "orders": 6448,
-        "pcDetailUrl": "//www.aliexpress.com/item/3256810441465652.html?pdp_npi=4%40dis%21USD%21US%20%24114.98%21US%20%2438.99%21%21%21114.98%2138.99%21%4021613b2717961585866312962e0f23%2112000053180281984%21sh%21US%210%21X",
+        "pcDetailUrl": "//www.aliexpress.com/item/3256810441465652.html?pdp_npi=4%40dis%21USD%21US%20%24114.98%21US%20%2438.99%21%21%21114.98%2138.99%21%400b0fe32e17961700732156449e0df8%2112000053180281984%21sh%21US%210%21X",
         "piecePriceMoney": {
           "amount": 114.98,
           "cent": 11498,
@@ -6777,7 +6777,7 @@
           "isDsaRiskItem": false,
           "riskType": null,
           "category_id_path": "202192403,100001205,410204",
-          "umpCostTime": "43",
+          "umpCostTime": "44",
           "pdpNpiTag": "[\"-2000\"]",
           "DISCOUNTED_PRICE_GAB_CODE": "DISCOUNTED_PRICE_ATMS_DEFAULT",
           "super_deal_product": false
@@ -6799,7 +6799,7 @@
         "tagResultIds": [],
         "trace": {
           "utLogMap": {
-            "traceid": "21613b2717961585866312962e0f23",
+            "traceid": "0b0fe32e17961700732156449e0df8",
             "x_object_type": "item",
             "is_detail_next": 1,
             "pageSize": 24,
@@ -6807,10 +6807,10 @@
             "sort_by": "default_default",
             "mixrank_success": false,
             "countryId": "US",
-            "algo_exp_id": "a425397b-7d8d-4853-89af-b6ad7f92d68a-23",
+            "algo_exp_id": "eda11099-d73c-4948-8ad9-7ba423a6af3f-23",
             "scene": "search",
-            "tpp_buckets": "687#2158#5492#225_687#2172#486685#158_687#2163#5560#206_687#2164#5583#845_687#2165#5588#633_687#2166#5613#923_687#2167#5620#530",
-            "pvid": "a425397b-7d8d-4853-89af-b6ad7f92d68a",
+            "tpp_buckets": "687#2158#438910#446_687#2172#486685#155_687#2163#5566#803_687#2164#5581#674_687#2165#5587#279_687#2166#5612#251_687#2167#5618#311",
+            "pvid": "eda11099-d73c-4948-8ad9-7ba423a6af3f",
             "hitDocs": 159,
             "listno": 23,
             "star_rating": 4.9,
@@ -6818,7 +6818,7 @@
             "currency": "USD",
             "pagePos": 23,
             "prod": 1005010627780404,
-            "algo_pvid": "a425397b-7d8d-4853-89af-b6ad7f92d68a",
+            "algo_pvid": "eda11099-d73c-4948-8ad9-7ba423a6af3f",
             "hit_19_forbidden": false,
             "query": "",
             "bizScene": "shop_general_search_buyer",
